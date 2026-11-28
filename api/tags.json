@@ -2,27 +2,27 @@
   {
     "name": "daily-logger",
     "type": "repo",
-    "count": 127
+    "count": 128
   },
   {
     "name": "ci-cd",
     "type": "practice",
-    "count": 103
+    "count": 104
   },
   {
     "name": "core",
     "type": "repo",
-    "count": 96
+    "count": 97
   },
   {
     "name": "assistant-centric",
     "type": "concept",
-    "count": 85
+    "count": 86
   },
   {
     "name": "hardening",
     "type": "practice",
-    "count": 60
+    "count": 61
   },
   {
     "name": "model-behavior-as-design",
@@ -32,7 +32,7 @@
   {
     "name": "tooling-for-iteration",
     "type": "concept",
-    "count": 38
+    "count": 39
   },
   {
     "name": "module-federation",
@@ -45,14 +45,14 @@
     "count": 38
   },
   {
-    "name": "security-as-emergent-ux",
-    "type": "concept",
+    "name": "rest-day",
+    "type": "activity",
     "count": 37
   },
   {
-    "name": "rest-day",
-    "type": "activity",
-    "count": 36
+    "name": "security-as-emergent-ux",
+    "type": "concept",
+    "count": 37
   },
   {
     "name": "adr",
@@ -260,6 +260,11 @@
     "count": 5
   },
   {
+    "name": "HouseholdAgentKit",
+    "type": "concept",
+    "count": 4
+  },
+  {
     "name": "seh-study",
     "type": "repo",
     "count": 4
@@ -313,11 +318,6 @@
     "name": "node-template",
     "type": "repo",
     "count": 4
-  },
-  {
-    "name": "HouseholdAgentKit",
-    "type": "concept",
-    "count": 3
   },
   {
     "name": "github-actions",
