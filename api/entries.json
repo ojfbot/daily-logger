@@ -1,5 +1,158 @@
 [
   {
+    "date": "2026-11-28",
+    "title": "Friday — Friday Article Publishes; PR #46 Is Breaking kit doctor on Every Fresh Checkout",
+    "summary": "One commit landed Friday — the Thursday article — while a P0 kit doctor SHA bug and seven HouseholdAgentKit PRs define the unblocked work queue heading into the weekend.",
+    "tags": [
+      {
+        "name": "daily-logger",
+        "type": "repo"
+      },
+      {
+        "name": "HouseholdAgentKit",
+        "type": "concept"
+      },
+      {
+        "name": "core",
+        "type": "repo"
+      },
+      {
+        "name": "hardening",
+        "type": "practice"
+      },
+      {
+        "name": "ci-cd",
+        "type": "practice"
+      },
+      {
+        "name": "assistant-centric",
+        "type": "concept"
+      },
+      {
+        "name": "tooling-for-iteration",
+        "type": "concept"
+      },
+      {
+        "name": "rest-day",
+        "type": "activity"
+      }
+    ],
+    "reposActive": [
+      "daily-logger",
+      "core",
+      "cca-prep"
+    ],
+    "commitCount": 1,
+    "activityType": "hardening",
+    "schemaVersion": 1,
+    "status": "draft",
+    "decisions": [
+      {
+        "title": "PR #46: Rebase-Merge Rewrites Commit SHAs — kit doctor Must Tolerate This (P0, Merge Now)",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Stacked PRs for HouseholdAgentKit Doctor Fixes: Merge Order Is Structural",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Engine Stage 0 Rejection as a Correctness Gate, Not a Policy Check",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Single-Decider Promote Script: One Process Owns the Decision",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "daily-cleaner Pipeline Alert as a Live Open Failure, Not a Footnote",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      }
+    ],
+    "actions": [],
+    "timeReferences": [
+      {
+        "text": "10:14Z",
+        "occurrence": 0,
+        "precision": "minute",
+        "at": "2026-11-27T10:14:08.000Z",
+        "evidence": {
+          "kind": "github-pull-request",
+          "repo": "ojfbot/daily-logger",
+          "ref": "615",
+          "event": "merged",
+          "url": "https://github.com/ojfbot/daily-logger/pull/615"
+        }
+      }
+    ],
+    "shipmentTimes": [
+      {
+        "status": "available",
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "615",
+          "url": "https://github.com/ojfbot/daily-logger/pull/615"
+        },
+        "at": "2026-11-27T10:14:08.000Z"
+      }
+    ],
+    "provenance": {
+      "schemaVersion": 1,
+      "run": {
+        "kind": "github-actions",
+        "capturedAt": "2026-11-28T17:45:32.696Z",
+        "runId": "46172004717",
+        "runNumber": 337,
+        "runAttempt": 1,
+        "event": "schedule",
+        "url": "https://github.com/ojfbot/daily-logger/actions/runs/46172004717",
+        "workflowRef": "ojfbot/daily-logger/.github/workflows/daily-blog.yml@refs/heads/main",
+        "sourceSha": "a370c3a2195854bf6d496f0a46e388c002e7ea1e",
+        "actor": "ojfbot",
+        "scheduleExpression": "30 3 * * *",
+        "timezone": "America/Chicago",
+        "timing": {
+          "status": "available",
+          "createdAt": "2026-11-28T17:43:32.000Z",
+          "startedAt": "2026-11-28T17:43:32.000Z",
+          "expectedAt": "2026-11-28T09:30:00.000Z",
+          "dispatchDelaySeconds": 29612,
+          "startDelaySeconds": 0
+        }
+      },
+      "authoring": [
+        {
+          "role": "draft",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "article-v8-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "e98dce2c035d74d5f1d68a6ba8bcc4da5b7da1059e42582e263f1e60eaa1ecba"
+        },
+        {
+          "role": "synthesis",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "council-synthesis-v3-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "3dfb130de94e33458f539a925d9d12446ffaaa88ad67a0b3c07801dbce21a325"
+        }
+      ],
+      "runtime": {
+        "nodeVersion": "v24.22.3",
+        "packageVersion": "0.1.0",
+        "runnerOs": "Linux",
+        "runnerArch": "X64",
+        "job": "generate"
+      }
+    }
+  },
+  {
     "date": "2026-11-27",
     "title": "Thursday — Single Article Commit; HouseholdAgentKit Cascade Deepens as FleetRunner Promote Redesign Advances",
     "summary": "Thursday's interval produced one commit — the daily article — while in-flight work on HouseholdAgentKit's twelve-PR review cascade and FleetRunner's promote redesign continued in open PRs.",

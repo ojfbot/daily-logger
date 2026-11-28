@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "suggestions": [],
+  "decisions": [],
+  "snapshot": {
+    "date": "2026-11-28",
+    "status": "draft",
+    "review": {
+      "state": "pending",
+      "reason": "Ambiguous or unsupported exact-command PR target; review pending"
+    },
+    "articleDigest": "90e729c8c703058832990a6e71af4342d0a0bcd722a6dedd259b495f20db62f3",
+    "roundId": "fe23ab2bdd7c765b53af9ed9b5726203429b9500d4934fc96307f671e57836f2",
+    "reviewCycle": {
+      "phase": "generation"
+    },
+    "actionKeys": [],
+    "draftCandidates": [
+      {
+        "candidateId": "025d1bc3cc2c0f951741a23d6be5bbfbc179d5af35e19e305e56eb254f57d986",
+        "payload": {
+          "command": "gh pr view 46 --repo ojfbot/HouseholdAgentKit --json state,reviewDecision,statusCheckRollup",
+          "description": "Check PR #46 review state and CI status. This is P0 and independent — if approved and green, merge immediately. kit doctor on main reads the founding review as unverified on every fresh checkout until this lands.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-11-28"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "7d6e15ecc4447def4891e814be6b2d286367cfdbe3d0ba8eb096536d0d91bd37",
+        "payload": {
+          "command": "gh pr close 731 --repo ojfbot/core --comment 'Superseded by #751; closing as conductor.'",
+          "description": "Close core #731. It is documented as superseded by #751 and left open for the conductor to close. Leaving a superseded promote PR open alongside a single-decider redesign is an inconsistency worth resolving before #751 merges.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-11-28"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "6266f4c27236d12f687d29410ef6ad9948b02c9a2a09b7d78128eece181ac276",
+        "payload": {
+          "command": "gh issue view 611 --repo ojfbot/daily-logger && gh run list --repo ojfbot/daily-logger --workflow daily-cleaner.yml --limit 5",
+          "description": "Investigate the actual failure mode behind issue #611. The alerting system is working — PR #608's hardened exit paths are producing signal — but the underlying cleaner failure is undiagnosed. Check the most recent workflow run logs to identify the error class before assigning an owner.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-11-28"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "b006ff4929cb55bbc439549f49c99034df5ad8e7445344af2ca7f8768c2231d8",
+        "payload": {
+          "command": "gh pr view 751 --repo ojfbot/core --json state,reviewDecision,statusCheckRollup",
+          "description": "Check the current review and CI state of core #751 (single-decider promote redesign). Its status is recorded as 'in review' but no approval or blocking detail is available from the evidence window.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-11-28"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "77569c66c09133b4400614ac78b76c33a971e599fea0a053071dc2c708a7fcc7",
+        "payload": {
+          "command": "gh pr view 656 --repo ojfbot/core --json state,updatedAt,comments,reviewDecision",
+          "description": "Determine the disposition of core #656 (commitlint + release-please fleet-wide). It appears in the open PR list with no recent activity, no documented dependency, and no stated status. Explicitly decide: active, parked, or closed.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-11-28"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      }
+    ],
+    "draftContext": {
+      "kind": "retained",
+      "markdown": "The two highest-priority unblocked actions entering the weekend: (1) verify PR #46 review state (approved? CI passing?) and merge it — this is P0 and independent of all other work; every fresh checkout of HouseholdAgentKit main is currently reading the founding review as unverified. (2) Close core #731 — it is superseded by #751, its disposition is documented, and leaving it open alongside a single-decider promote PR is architecturally inconsistent. After those two: begin investigation of daily-logger issue #611 to identify the actual failure mode of the daily-cleaner; the failure is live and undiagnosed with no named owner. The HouseholdAgentKit doctor stack (#48 → #49 → #50 → #51) cannot advance until #48 merges; that is an owner-gated decision. The rung-1 integration ladder definition should be documented before the merge sequence completes so the qualifying criteria are written down rather than implied. Core #656 disposition (active, parked, or deprioritized) should be explicitly decided — an open PR with no story is a decision deferred. The five daily-logger audit draft accumulation (#606–#616) and their reconciliation cadence are not fully documented; whether this is a backlog smell or operating as designed cannot be determined from available evidence. The cca-prep LCAE stack (#40, #41) is stalled on an owner merge of #40 with no recorded activity in the window."
+    },
+    "stateDigest": "f325c1239c6ed62b82cf0fc4389363c4d2857ed18ee26054429f738470d9b71a",
+    "verification": {
+      "proposer": "not-verified",
+      "verifier": "not-verified",
+      "promptVersion": "action-review-pending-v5-draft-candidate-custody",
+      "proposalSha256": "62a2fed3d6e08c44835fce71f02210b1ddabfb066e39edf1e6c261988f824dd3",
+      "verdicts": []
+    },
+    "sources": [],
+    "evidenceRequests": [],
+    "rejected": []
+  }
+}
