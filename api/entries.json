@@ -1,5 +1,147 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Sunday — Sunday Rest Day: HouseholdAgentKit Cascade Holds While the Staleness-and-Retirement Research Thread Closes",
+    "summary": "No commits landed Sunday; the audit window surfaces a dense HouseholdAgentKit PR queue, seven closed staleness-research issues, and the P0 kit doctor SHA fix still awaiting merge.",
+    "tags": [
+      {
+        "name": "daily-logger",
+        "type": "repo"
+      },
+      {
+        "name": "core",
+        "type": "repo"
+      },
+      {
+        "name": "HouseholdAgentKit",
+        "type": "concept"
+      },
+      {
+        "name": "cca-prep",
+        "type": "repo"
+      },
+      {
+        "name": "rest-day",
+        "type": "activity"
+      },
+      {
+        "name": "hardening",
+        "type": "practice"
+      },
+      {
+        "name": "ci-cd",
+        "type": "practice"
+      },
+      {
+        "name": "assistant-centric",
+        "type": "concept"
+      },
+      {
+        "name": "security-as-emergent-ux",
+        "type": "concept"
+      }
+    ],
+    "reposActive": [
+      "daily-logger",
+      "core",
+      "cca-prep"
+    ],
+    "commitCount": 2,
+    "activityType": "hardening",
+    "schemaVersion": 1,
+    "status": "draft",
+    "decisions": [
+      {
+        "title": "P0 kit doctor SHA fix (#46) must land before the stacked doctor sequence",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "FleetRunner promote script has two competing PRs (core #731 and #751) — only one should merge",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Wayfinder staleness-and-retirement research closes grilling phase before prototype work begins",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Independent article audit PR (#618) opened inside the window — read-only registration, not a disposition",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "HouseholdAgentKit #47 (settings script ruleset check, C2) can merge independently of the stacked sequence",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      }
+    ],
+    "actions": [],
+    "issueTimes": [
+      {
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "611",
+          "url": "https://github.com/ojfbot/daily-logger/issues/611"
+        },
+        "event": "updated",
+        "at": "2026-11-28T17:54:39.000Z"
+      }
+    ],
+    "provenance": {
+      "schemaVersion": 1,
+      "run": {
+        "kind": "github-actions",
+        "capturedAt": "2026-11-30T10:02:27.424Z",
+        "runId": "46395982460",
+        "runNumber": 339,
+        "runAttempt": 1,
+        "event": "workflow_dispatch",
+        "url": "https://github.com/ojfbot/daily-logger/actions/runs/46395982460",
+        "workflowRef": "ojfbot/daily-logger/.github/workflows/daily-blog.yml@refs/heads/main",
+        "sourceSha": "487fe23982352e8a535b1284ab1b480478c5c976",
+        "actor": "ojfbot",
+        "scheduleExpression": "30 3 * * *",
+        "timezone": "America/Chicago",
+        "timing": {
+          "status": "available",
+          "createdAt": "2026-11-30T10:01:05.000Z",
+          "startedAt": "2026-11-30T10:01:05.000Z",
+          "expectedAt": "2026-11-30T09:30:00.000Z",
+          "dispatchDelaySeconds": 1865,
+          "startDelaySeconds": 0
+        }
+      },
+      "authoring": [
+        {
+          "role": "draft",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "article-v8-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "1f77b56f789d818b02f9b24cb876bb631c4a504c2c8f1246cf875237fadab523"
+        },
+        {
+          "role": "synthesis",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "council-synthesis-v3-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "3dfb130de94e33458f539a925d9d12446ffaaa88ad67a0b3c07801dbce21a325"
+        }
+      ],
+      "runtime": {
+        "nodeVersion": "v24.22.3",
+        "packageVersion": "0.1.0",
+        "runnerOs": "Linux",
+        "runnerArch": "X64",
+        "job": "generate"
+      }
+    }
+  },
+  {
     "date": "2026-11-28",
     "title": "Friday — Friday Article Publishes; PR #46 Is Breaking kit doctor on Every Fresh Checkout",
     "summary": "One commit landed Friday — the Thursday article — while a P0 kit doctor SHA bug and seven HouseholdAgentKit PRs define the unblocked work queue heading into the weekend.",

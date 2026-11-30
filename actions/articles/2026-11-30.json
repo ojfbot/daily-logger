@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "suggestions": [],
+  "decisions": [],
+  "snapshot": {
+    "date": "2026-11-30",
+    "status": "draft",
+    "review": {
+      "state": "pending",
+      "reason": "Ambiguous or unsupported exact-command PR target; review pending"
+    },
+    "articleDigest": "f68d1e4ab724e6664206c266150b122eaac7992fbf3b768585f0aec1a161ac65",
+    "roundId": "9342c267831a4629e976f5e0160535a9db9ac1e111ddfc0d23e169fdebe00838",
+    "reviewCycle": {
+      "phase": "generation"
+    },
+    "actionKeys": [],
+    "draftCandidates": [
+      {
+        "candidateId": "e11a557c648404d3080fc99193b0e437e02984a178011c981e78737ddb27eb51",
+        "payload": {
+          "command": "gh pr merge 46 --merge --repo ojfbot/HouseholdAgentKit",
+          "description": "Merge the P0 kit doctor SHA correctness fix. CI is passing and this PR is independent of all stacked work. Unblocks #48, #49, #50, #51, and establishes the known-good baseline required before the doctor cascade can be trusted.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-11-30"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "9737c0e96a0844fc54e7ee5ec259e3ff856f3805aeb4bc8c724d9b07b2403c15",
+        "payload": {
+          "command": "gh pr close 731 --repo ojfbot/core --comment 'Superseded by #751 (single-decider redesign). Closing per #751 description.'",
+          "description": "Close the superseded FleetRunner promote PR. No code change required. Removes reviewer ambiguity about which design is authoritative for slice 4 and allows #751 to proceed as the sole candidate.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-11-30"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "d267116887ec7e613c58dfb9a16e1624631cd9b249a8279c6a42e77d43afd042",
+        "payload": {
+          "command": "gh issue view 611 --repo ojfbot/daily-logger",
+          "description": "Review the open pipeline alert issue for daily-cleaner.yml failures. No PR has closed it; it has no owner action on record and was previously visible only in the encoded continuation block. Confirm current status and assign an owner or close if resolved.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-11-30"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "7cc9c148b9de7e7e000b7c1d9e1a98e2cf17f286402beb2c6ef6eb1a4dae2222",
+        "payload": {
+          "command": "gh pr view 745 --repo ojfbot/core",
+          "description": "Confirm the specific action required for conductor acceptance of the wayfinder staleness-and-retirement map draft (#745) — PR approval, merge, or label change. ADR-0101 gates the prototype session on this acceptance but the mechanism is not specified in available context.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-11-30"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      }
+    ],
+    "draftContext": {
+      "kind": "retained",
+      "markdown": "Critical path, stated explicitly: (1) Merge HouseholdAgentKit #46 — CI-passing, no blockers, independent of stacked work; unblocks #48, #49, #50, #51, and sets the known-good baseline for #52. (2) Conductor closes core #731 — no code required; unblocks FleetRunner slice 4 and makes #751 the sole candidate. Everything else is LATER relative to these two actions.\n\nOwner gates: The conductor is the named human owner of two gates — closing #731 and accepting core #745. Project context does not specify whether \"conductor\" maps to a named individual or a team role; that ambiguity is unresolved. The acceptance mechanism for #745 (PR approval, merge, or label change) is also unspecified in ADR-0101 as surfaced here.\n\nADR gap: The single-decider constraint in core #751 (race-condition elimination for promotion decisions) is not captured in any ADR. Whether an ADR is required before merge, written after merge, or not planned is not documented in available project context. This should be resolved before #751 merges.\n\nSHA-vs-tree-hash design question: The original SHA-based verifier design in `kit doctor` is not explained in an ADR. Available evidence does not confirm whether it was a GitHub API constraint, a deliberate simplicity tradeoff, or an oversight. The fix PR (#46) is the authoritative source for that history; reviewers of #48–#51 should read it before reviewing the cascade.\n\nAudit draft accumulation: Six daily-logger audit drafts (#606, #607, #612, #614, #616, #618) are open with no accepted findings, oldest dating to 2026-11-23. The cadence or trigger that moves a draft from registered to accepted is not documented in available project context. Whether this accumulation is normal operating rhythm or a process backlog is an open question.\n\ndaily-logger #611 (pipeline alert for daily-cleaner.yml failures): open tracked issue, no PR closing it, no owner action on record.\n\nSkill telemetry stream: marked LEGACY, frozen as of 2026-05-12 — now six and a half months stale. No replacement stream or unfreeze timeline is documented in available project context. Figures from this stream are undercount baselines, not trend signals.\n\nBase64 continuation block: the DRAFT_CONTINUATION_CONTEXT comment visible in the draft source is a generation artifact. It should be stripped by the publish pipeline before shipping. Whether the pipeline does this automatically is not confirmed; this warrants a pre-publish checklist item if not.\n\ncca-prep #40 is a prerequisite for #41; both are independent of HouseholdAgentKit and FleetRunner tracks. No Frame-track work was active in this window."
+    },
+    "stateDigest": "fe75f49b9ce7c9ed0a37cf80850a8b7eb0798d6e17a5ad8df52f2804d0505ba2",
+    "verification": {
+      "proposer": "not-verified",
+      "verifier": "not-verified",
+      "promptVersion": "action-review-pending-v5-draft-candidate-custody",
+      "proposalSha256": "62a2fed3d6e08c44835fce71f02210b1ddabfb066e39edf1e6c261988f824dd3",
+      "verdicts": []
+    },
+    "sources": [],
+    "evidenceRequests": [],
+    "rejected": []
+  }
+}
