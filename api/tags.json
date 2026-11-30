@@ -2,27 +2,27 @@
   {
     "name": "daily-logger",
     "type": "repo",
-    "count": 128
+    "count": 129
   },
   {
     "name": "ci-cd",
     "type": "practice",
-    "count": 104
+    "count": 105
   },
   {
     "name": "core",
     "type": "repo",
-    "count": 97
+    "count": 98
   },
   {
     "name": "assistant-centric",
     "type": "concept",
-    "count": 86
+    "count": 87
   },
   {
     "name": "hardening",
     "type": "practice",
-    "count": 61
+    "count": 62
   },
   {
     "name": "model-behavior-as-design",
@@ -35,6 +35,16 @@
     "count": 39
   },
   {
+    "name": "rest-day",
+    "type": "activity",
+    "count": 38
+  },
+  {
+    "name": "security-as-emergent-ux",
+    "type": "concept",
+    "count": 38
+  },
+  {
     "name": "module-federation",
     "type": "arch",
     "count": 38
@@ -43,16 +53,6 @@
     "name": "shell",
     "type": "repo",
     "count": 38
-  },
-  {
-    "name": "rest-day",
-    "type": "activity",
-    "count": 37
-  },
-  {
-    "name": "security-as-emergent-ux",
-    "type": "concept",
-    "count": 37
   },
   {
     "name": "adr",
@@ -175,6 +175,11 @@
     "count": 8
   },
   {
+    "name": "cca-prep",
+    "type": "repo",
+    "count": 7
+  },
+  {
     "name": "ojfbot",
     "type": "concept",
     "count": 7
@@ -210,14 +215,14 @@
     "count": 7
   },
   {
-    "name": "cca-prep",
-    "type": "repo",
-    "count": 6
-  },
-  {
     "name": "build",
     "type": "concept",
     "count": 6
+  },
+  {
+    "name": "HouseholdAgentKit",
+    "type": "concept",
+    "count": 5
   },
   {
     "name": "data-layer-integrity",
@@ -258,11 +263,6 @@
     "name": "container-presenter",
     "type": "arch",
     "count": 5
-  },
-  {
-    "name": "HouseholdAgentKit",
-    "type": "concept",
-    "count": 4
   },
   {
     "name": "seh-study",
