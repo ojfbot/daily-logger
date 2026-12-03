@@ -12,7 +12,7 @@
   },
   "reviewedAt": "2026-12-03T18:53:45Z",
   "scope": "Final deployed Draft JSON and pinned source/article/action bytes; HouseholdAgentKit #38 and #45 plus PRs #46-#52 and current review receipts; core #751; cca-prep #40 and #41 current-head commits; DailyLogger #620, #611, their workflow logs and the all-open review Draft queue; held-candidate custody. Browser-rendered article and authenticated review UI unavailable. Read-only advisory review; no article revision or acceptance, finding disposition, action admission or settlement, readiness/merge, workflow dispatch, runtime, or scheduling authority.",
-  "fullRecordBlobSha": "f254a3927ad993fabcf51fc02ba441a837b6d207",
+  "fullRecordBlobSha": "a82e58fc8533e22c032aeaa9afc6f0266200d0bf",
   "fullRecordPath": "reviews/articles/2026-12-03-349235bce314c3dcf32de1c6fc60f7230826de80.md",
   "result": "completed",
   "findings": [
