@@ -1,5 +1,199 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Wednesday — Wednesday Rest Day: HouseholdAgentKit Cascade Holds While cca-prep and FleetRunner Advance in Review",
+    "summary": "No commits landed Wednesday; the open PR queue shows HouseholdAgentKit's doctor stack still unmerged, FleetRunner slice 4 updated overnight, and cca-prep's LCAE pack refreshed.",
+    "tags": [
+      {
+        "name": "daily-logger",
+        "type": "repo"
+      },
+      {
+        "name": "HouseholdAgentKit",
+        "type": "concept"
+      },
+      {
+        "name": "cca-prep",
+        "type": "repo"
+      },
+      {
+        "name": "core",
+        "type": "repo"
+      },
+      {
+        "name": "rest-day",
+        "type": "activity"
+      },
+      {
+        "name": "hardening",
+        "type": "practice"
+      },
+      {
+        "name": "assistant-centric",
+        "type": "concept"
+      },
+      {
+        "name": "ci-cd",
+        "type": "practice"
+      }
+    ],
+    "reposActive": [
+      "core",
+      "cca-prep",
+      "daily-logger"
+    ],
+    "commitCount": 2,
+    "activityType": "hardening",
+    "schemaVersion": 1,
+    "status": "draft",
+    "decisions": [
+      {
+        "title": "HouseholdAgentKit's doctor PRs must merge in dependency order, not in parallel",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "PR #46 (SHA rebase-merge tolerance) is the logical prerequisite before the doctor stack can be trusted — and has been unmerged for eight days with no recorded technical blocker",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "FleetRunner slice 4 redesigned to a single-decider promote: core #751 supersedes #731",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "daily-logger pipeline alerts (#620 and #611) are live undiagnosed failures with no recorded owner",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      }
+    ],
+    "actions": [],
+    "timeReferences": [
+      {
+        "text": "2026-12-02T23:00–2026-12-03T00:30",
+        "occurrence": 0,
+        "kind": "interval",
+        "start": {
+          "text": "2026-12-02T23:00",
+          "precision": "minute",
+          "certainty": "exact",
+          "resolution": {
+            "kind": "unresolved",
+            "reason": "unsupported-format"
+          }
+        },
+        "end": {
+          "text": "2026-12-03T00:30",
+          "precision": "minute",
+          "certainty": "exact",
+          "resolution": {
+            "kind": "unresolved",
+            "reason": "unsupported-format"
+          }
+        },
+        "relation": "unestablished"
+      }
+    ],
+    "shipmentTimes": [
+      {
+        "status": "unavailable",
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "751",
+          "url": "https://github.com/ojfbot/daily-logger/pull/751"
+        },
+        "reason": "missing-merge-time"
+      },
+      {
+        "status": "unavailable",
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "40",
+          "url": "https://github.com/ojfbot/daily-logger/pull/40"
+        },
+        "reason": "missing-merge-time"
+      },
+      {
+        "status": "unavailable",
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "41",
+          "url": "https://github.com/ojfbot/daily-logger/pull/41"
+        },
+        "reason": "missing-merge-time"
+      },
+      {
+        "status": "unavailable",
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "48",
+          "url": "https://github.com/ojfbot/daily-logger/pull/48"
+        },
+        "reason": "missing-merge-time"
+      },
+      {
+        "status": "unavailable",
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "52",
+          "url": "https://github.com/ojfbot/daily-logger/pull/52"
+        },
+        "reason": "missing-merge-time"
+      }
+    ],
+    "provenance": {
+      "schemaVersion": 1,
+      "run": {
+        "kind": "github-actions",
+        "capturedAt": "2026-12-03T11:57:57.666Z",
+        "runId": "47100708688",
+        "runNumber": 342,
+        "runAttempt": 1,
+        "event": "schedule",
+        "url": "https://github.com/ojfbot/daily-logger/actions/runs/47100708688",
+        "workflowRef": "ojfbot/daily-logger/.github/workflows/daily-blog.yml@refs/heads/main",
+        "sourceSha": "f157fa6815ca9b7e57b31477401a82ddac916fef",
+        "actor": "ojfbot",
+        "scheduleExpression": "30 3 * * *",
+        "timezone": "America/Chicago",
+        "timing": {
+          "status": "available",
+          "createdAt": "2026-12-03T11:56:21.000Z",
+          "startedAt": "2026-12-03T11:56:21.000Z",
+          "expectedAt": "2026-12-03T09:30:00.000Z",
+          "dispatchDelaySeconds": 8781,
+          "startDelaySeconds": 0
+        }
+      },
+      "authoring": [
+        {
+          "role": "draft",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "article-v8-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "1f77b56f789d818b02f9b24cb876bb631c4a504c2c8f1246cf875237fadab523"
+        },
+        {
+          "role": "synthesis",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "council-synthesis-v3-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "3dfb130de94e33458f539a925d9d12446ffaaa88ad67a0b3c07801dbce21a325"
+        }
+      ],
+      "runtime": {
+        "nodeVersion": "v24.22.3",
+        "packageVersion": "0.1.0",
+        "runnerOs": "Linux",
+        "runnerArch": "X64",
+        "job": "generate"
+      }
+    }
+  },
+  {
     "date": "2026-11-30",
     "title": "Sunday — Sunday Rest Day: HouseholdAgentKit Cascade Holds While the Staleness-and-Retirement Research Thread Closes",
     "summary": "No commits landed Sunday; the audit window surfaces a dense HouseholdAgentKit PR queue, seven closed staleness-research issues, and the P0 kit doctor SHA fix still awaiting merge.",

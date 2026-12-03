@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "suggestions": [],
+  "decisions": [],
+  "snapshot": {
+    "date": "2026-12-03",
+    "status": "draft",
+    "review": {
+      "state": "pending",
+      "reason": "Ambiguous or unsupported exact-command PR target; review pending"
+    },
+    "articleDigest": "f29d9c23bd61282658890dbe65f0fe17b979918f87932211c01f2031f9eba8dc",
+    "roundId": "94239edbb263c625b82583a9bf4c48a825d4f0ff06a4064fffe7cb8ce9f6d0e4",
+    "reviewCycle": {
+      "phase": "generation"
+    },
+    "actionKeys": [],
+    "draftCandidates": [
+      {
+        "candidateId": "f03e278cb551575700a394cc5e1f3c3cf9b4f3e8b62fdc965214c8300141e57c",
+        "payload": {
+          "command": "gh pr view 46 --repo ojfbot/HouseholdAgentKit && gh pr merge 46 --repo ojfbot/HouseholdAgentKit",
+          "description": "PR #46 is CI-passing, independent, and the sole correctness prerequisite for the entire doctor stack. The hold is an owner-gate with no recorded rationale. Inspect and merge, or record the reason for the continued hold so the team can act on it.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-03"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "6fa81346b6da4efbb526bbf7a5fd0b38fb738faa8ee0536ddb4e260969927610",
+        "payload": {
+          "command": "gh run list --workflow=daily-blog.yml --repo ojfbot/daily-logger --limit 5 && gh run view <failing-run-id> --log-failed",
+          "description": "Issue #620 flags daily-blog.yml as failing with no recorded diagnosis. Inspect the most recent failing run log to identify whether the failure is a secret expiry, cron misconfiguration, auth failure, or dependency issue. Record findings in #620. Repeat for daily-cleaner.yml (#611).",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-03"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "3b2bb7d69dbe0a0f49c9cd955879e8dbffe21efc9067fe145abd1b2f885c7d8a",
+        "payload": {
+          "command": "gh pr view 47 --repo ojfbot/HouseholdAgentKit",
+          "description": "PR #47 (settings script checks applied ruleset against main.json) has no stack annotation in the available evidence. Confirm whether it is independent, stacked on #46, or otherwise blocked before the next merge window.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-03"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "3dc6e145d662db88659545c543630d181e1395ea98ccc25882995ad7ed5b2594",
+        "payload": {
+          "command": "gh pr close 731 --repo ojfbot/core --comment 'Superseded by #751 (single-decider promote). Closing per conductor handoff.'",
+          "description": "Core #731 was superseded by #751 and is noted as 'left open for the conductor to close' with no recorded trigger. A superseded PR sitting open accumulates confusion. Close it with a linking comment.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-12-03"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "e018dc47a7681895d28d6c2ea9cedc82af028aff5691087ab35d9e9d6ec0423f",
+        "payload": {
+          "command": "gh pr view 40 --repo ojfbot/cca-prep",
+          "description": "cca-prep #40 is the prerequisite for #41 (timed docs lookup, a correctness item for the semi-open-book LCAE exam). Whether #40 is review-complete and mergeable is not recorded. Confirm readiness before the next merge window.",
+          "repo": "cca-prep",
+          "status": "open",
+          "sourceDate": "2026-12-03"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      }
+    ],
+    "draftContext": {
+      "kind": "retained",
+      "markdown": "The P0 item remains HouseholdAgentKit #46 — CI-passing, independent, unmerged since 2026-11-25. No technical blocker is recorded; this is an owner-gate decision. The hold rationale (review policy, trust threshold, second-eyes requirement, or simple inattention) is not documented and should be recorded before the next window. After #46 merges, the doctor sequence (#48 → #49 → #50 → #51) can proceed in dependency order; #52 and #47 are parallel candidates whose readiness is unverified.\n\nThe daily-blog.yml pipeline alert (#620, opened 2026-12-02) is undiagnosed and has no assigned owner. The daily-cleaner.yml alert (#611, opened 2026-11-25) is in the same state. The contradiction between a failing publication pipeline and a successfully published article is unresolved — the right investigative step is to inspect the failing workflow run log in the daily-logger Actions tab. Neither alert has a recorded owner assignment.\n\nCore #731 (superseded FleetRunner slice 4 script) is left open for the conductor to close. No named person, event, or date is recorded as the close trigger; this is an open liability in the PR queue.\n\ncca-prep #40 is the prerequisite for #41. Whether #40 is review-complete and mergeable is not recorded in the available evidence — this is an owner-gate question, not a CI question.\n\nPR #47 (HouseholdAgentKit settings script) has no stack annotation in the supplied evidence. Its dependency status relative to the doctor stack is unknown and should be clarified before the next merge window.\n\nSix daily-logger audit draft PRs (#606, #607, #612, #614, #616, #618) have been open between 5 and 10 days with no recorded merge or close criteria and no recorded owner. These are not blocking active work but will accumulate as queue noise without a defined disposition path.\n\nThe skill telemetry legacy stream has been frozen since 2026-05-12. No restoration timeline is recorded. The decision of whether to restore the instrumentation or suppress the metric from publication is a parked lower-priority item; it should not block the HouseholdAgentKit cascade or the pipeline alert triage."
+    },
+    "stateDigest": "113ab461a7bbb2d4748246f0cd71db5da3705f0d4321dc3444f5b75161072b4c",
+    "verification": {
+      "proposer": "not-verified",
+      "verifier": "not-verified",
+      "promptVersion": "action-review-pending-v5-draft-candidate-custody",
+      "proposalSha256": "62a2fed3d6e08c44835fce71f02210b1ddabfb066e39edf1e6c261988f824dd3",
+      "verdicts": []
+    },
+    "sources": [],
+    "evidenceRequests": [],
+    "rejected": []
+  }
+}
