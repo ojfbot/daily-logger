@@ -1,5 +1,182 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Thursday — Thursday Article Publishes; HouseholdAgentKit Cascade and FleetRunner Promote Script Hold in Review",
+    "summary": "One commit landed Thursday — the Wednesday article — while the HouseholdAgentKit doctor stack, FleetRunner's promote redesign, and two pipeline alerts remain unresolved in the open queue.",
+    "tags": [
+      {
+        "name": "daily-logger",
+        "type": "repo"
+      },
+      {
+        "name": "core",
+        "type": "repo"
+      },
+      {
+        "name": "HouseholdAgentKit",
+        "type": "concept"
+      },
+      {
+        "name": "cca-prep",
+        "type": "repo"
+      },
+      {
+        "name": "hardening",
+        "type": "practice"
+      },
+      {
+        "name": "assistant-centric",
+        "type": "concept"
+      },
+      {
+        "name": "ci-cd",
+        "type": "practice"
+      },
+      {
+        "name": "tooling-for-iteration",
+        "type": "concept"
+      },
+      {
+        "name": "cca-prep",
+        "type": "repo"
+      }
+    ],
+    "reposActive": [
+      "daily-logger",
+      "core",
+      "cca-prep"
+    ],
+    "commitCount": 1,
+    "activityType": "hardening",
+    "schemaVersion": 1,
+    "status": "draft",
+    "decisions": [
+      {
+        "title": "The independent audit draft opens immediately after publication — not on a delay",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Four consecutive low-commit days are a signal about queue drainage, not about output rate",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "core #751 supersedes #731 but intentionally leaves #731 open for the conductor to close",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Two pipeline alerts in daily-logger (#611, #620) remain open and undiagnosed across multiple intervals",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      }
+    ],
+    "actions": [],
+    "timeReferences": [
+      {
+        "text": "12:07Z",
+        "occurrence": 0,
+        "precision": "minute",
+        "at": "2026-12-03T12:07:42.000Z",
+        "evidence": {
+          "kind": "github-pull-request",
+          "repo": "ojfbot/daily-logger",
+          "ref": "621",
+          "event": "merged",
+          "url": "https://github.com/ojfbot/daily-logger/pull/621"
+        }
+      },
+      {
+        "text": "18:58Z",
+        "occurrence": 0,
+        "precision": "minute",
+        "at": "2026-12-03T18:58:24.000Z",
+        "evidence": {
+          "kind": "github-pull-request",
+          "repo": "ojfbot/daily-logger",
+          "ref": "622",
+          "event": "opened",
+          "url": "https://github.com/ojfbot/daily-logger/pull/622"
+        }
+      },
+      {
+        "text": "18:58Z",
+        "occurrence": 1,
+        "precision": "minute",
+        "at": "2026-12-03T18:58:24.000Z",
+        "evidence": {
+          "kind": "github-pull-request",
+          "repo": "ojfbot/daily-logger",
+          "ref": "622",
+          "event": "opened",
+          "url": "https://github.com/ojfbot/daily-logger/pull/622"
+        }
+      }
+    ],
+    "shipmentTimes": [
+      {
+        "status": "available",
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "621",
+          "url": "https://github.com/ojfbot/daily-logger/pull/621"
+        },
+        "at": "2026-12-03T12:07:42.000Z"
+      }
+    ],
+    "provenance": {
+      "schemaVersion": 1,
+      "run": {
+        "kind": "github-actions",
+        "capturedAt": "2026-12-04T14:46:56.446Z",
+        "runId": "47357296353",
+        "runNumber": 343,
+        "runAttempt": 1,
+        "event": "workflow_dispatch",
+        "url": "https://github.com/ojfbot/daily-logger/actions/runs/47357296353",
+        "workflowRef": "ojfbot/daily-logger/.github/workflows/daily-blog.yml@refs/heads/main",
+        "sourceSha": "349235bce314c3dcf32de1c6fc60f7230826de80",
+        "actor": "ojfbot",
+        "scheduleExpression": "30 3 * * *",
+        "timezone": "America/Chicago",
+        "timing": {
+          "status": "available",
+          "createdAt": "2026-12-04T14:45:19.000Z",
+          "startedAt": "2026-12-04T14:45:19.000Z",
+          "expectedAt": "2026-12-04T09:30:00.000Z",
+          "dispatchDelaySeconds": 18919,
+          "startDelaySeconds": 0
+        }
+      },
+      "authoring": [
+        {
+          "role": "draft",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "article-v8-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "1f77b56f789d818b02f9b24cb876bb631c4a504c2c8f1246cf875237fadab523"
+        },
+        {
+          "role": "synthesis",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "council-synthesis-v3-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "3dfb130de94e33458f539a925d9d12446ffaaa88ad67a0b3c07801dbce21a325"
+        }
+      ],
+      "runtime": {
+        "nodeVersion": "v24.22.3",
+        "packageVersion": "0.1.0",
+        "runnerOs": "Linux",
+        "runnerArch": "X64",
+        "job": "generate"
+      }
+    }
+  },
+  {
     "date": "2026-12-03",
     "title": "Wednesday — Wednesday Rest Day: HouseholdAgentKit Cascade Holds While cca-prep and FleetRunner Advance in Review",
     "summary": "No commits landed Wednesday; the open PR queue shows HouseholdAgentKit's doctor stack still unmerged, FleetRunner slice 4 updated overnight, and cca-prep's LCAE pack refreshed.",

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "suggestions": [],
+  "decisions": [],
+  "snapshot": {
+    "date": "2026-12-04",
+    "status": "draft",
+    "review": {
+      "state": "pending",
+      "reason": "Ambiguous or unsupported exact-command PR target; review pending"
+    },
+    "articleDigest": "baa66ec3b09ba8d3405d39da546d4a26da932ab077df0022c7ba66acdd4a108b",
+    "roundId": "54ee613983f606f8147cde3aad76dc0d98caf5a4f534cae515d18b27698cc9d5",
+    "reviewCycle": {
+      "phase": "generation"
+    },
+    "actionKeys": [],
+    "draftCandidates": [
+      {
+        "candidateId": "9b0b85ab59485a2031fda0d1a921162ee33b7f54d1848dc423b0bdcc31983894",
+        "payload": {
+          "command": "gh pr merge 46 --repo ojfbot/HouseholdAgentKit --merge",
+          "description": "HouseholdAgentKit #46 (P0 SHA fix) is independently mergeable with CI passing. It is the single gate for the entire four-PR doctor stack (#48 → #49 → #50 → #51). Every day it remains open extends the window in which downstream PRs are reviewed against a verifier known to produce false-greens.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-04"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "f9587baf127489b2bbf24ad7b3ea776c3a79c41f2ef92e5b2c6c7029d7b135d3",
+        "payload": {
+          "command": "gh issue comment 620 --repo ojfbot/daily-logger --body '/disable' && gh issue comment 611 --repo ojfbot/daily-logger --body '/disable'",
+          "description": "Issue #620 (daily-blog.yml failing, opened 2026-12-02) and #611 (daily-cleaner.yml failing, opened 2026-11-25) are undiagnosed across multiple intervals. Issuing /disable suppresses the cron and stops duplicate alert issues from opening while root cause investigation is deferred. Alert channels that fire without resolution train reviewers to ignore them; this is the same failure mode the pipeline-alert system is designed to prevent.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-04"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "c619a8e21dc4ef7fef0cc5bc2a381aa25a046041722cb3d101ff67aa4865fb7b",
+        "payload": {
+          "command": "gh pr close 731 --repo ojfbot/core --comment 'Superseded by #751 (single-decider promote, slice 4). Closing to clear conductor queue; rationale preserved in #751 description.'",
+          "description": "Core #731 is explicitly superseded by #751 and has been open for at minimum four days with no close action recorded. The duplicate open PR adds noise and the conductor role's current assignment is not established. Closing with an explicit comment preserves the rationale trail without leaving an ambiguous open PR.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-12-04"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "1a30581ab7f9290576f1b9260d3f314f5054a4d2a041e73b2bed2ab610f5be85",
+        "payload": {
+          "command": "gh pr merge 40 --repo ojfbot/cca-prep --merge",
+          "description": "cca-prep #40 (LCAE exam pack) is independently mergeable and has been open since 2026-11-24. #41 (timed docs lookup + Labs tab) cannot retarget to main until #40 lands. No technical blocker is recorded.",
+          "repo": "cca-prep",
+          "status": "open",
+          "sourceDate": "2026-12-04"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "6cfd894eb5c68d552fc959412ad67d0122eea23477b90ff4602b67b002aa7afd",
+        "payload": {
+          "command": "gh issue create --repo ojfbot/daily-logger --title 'Define audit draft lifecycle: merge, close, or permanent record?' --body 'Six audit draft PRs (#607, #612, #614, #616, #618, #622) are simultaneously open with no documented lifecycle. Define and record whether audit drafts close after findings are addressed, accumulate as permanent records, or follow another path. Without a defined exit condition, the audit PR list grows indefinitely and becomes its own undiagnosed noise source.'",
+          "description": "The audit draft lifecycle is undefined in available project context. Six drafts are open simultaneously with no recorded findings, no merge, and no close. An undefined lifecycle for a recurring process is a process debt; this issue captures the question before the list grows further.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-04"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      }
+    ],
+    "draftContext": {
+      "kind": "retained",
+      "markdown": "Interval contains one commit (349235b, daily-logger) and one merged PR (#621). Independent audit draft #622 opened and updated within the interval; prior audit drafts #607, #612, #614, #616, #618 predate the interval and their review state is not established by in-window events. The defined lifecycle for audit drafts (whether they close, merge, or accumulate as permanent records) is not documented in available project context — this is an open triage question.\n\nHouseholdAgentKit #46: CI passing, no dependency, no technical gap. Has been open since approximately 2026-11-25 (ten days at time of writing). The merge decision owner is not named in the available project context. This is a decision gap, not a sequencing gap. All four PRs in the downstream doctor stack (#48–#51) have been reviewed against the false-green verifier that #46 fixes; quality integrity exposure grows with each additional review cycle against an unpatched verifier.\n\nCore #731: explicitly superseded by #751, open for conductor close. The conductor role's current assignment (human or automated) is not established in available context; #731 has been in this state for at minimum four days with no close action recorded.\n\nPipeline alerts #611 and #620: undiagnosed, no `/disable` issued. Reason for non-action is not recorded — may be permissions, a prior decision required, or simply undone. This action has been named in multiple consecutive articles without being taken; that gap is itself a signal.\n\nFrame (Tier-A app cluster) does not appear in this interval's work queue. Whether that is intentional prioritization or drift is not established by the available project context.\n\nCore #730 and #745: docs drafts with no open date, no active/parked status, and no intended resolution path established in available context. Docs drafts that sit open accumulate drift from the systems they document; their age and disposition warrant a triage pass.\n\nSkill telemetry stream frozen since 2026-05-12; zero sessions, zero skills invoked. No replacement plan or unfreeze timeline is documented in available context. The 100% quality coverage figure is a vacuous result at zero-session volume and carries no signal. Section is included for template continuity only; no decisions should be derived from it."
+    },
+    "stateDigest": "c5d89b5385a28034530faed859e3411d0ef051694163b8bb30c3de233fc46d53",
+    "verification": {
+      "proposer": "not-verified",
+      "verifier": "not-verified",
+      "promptVersion": "action-review-pending-v5-draft-candidate-custody",
+      "proposalSha256": "62a2fed3d6e08c44835fce71f02210b1ddabfb066e39edf1e6c261988f824dd3",
+      "verdicts": []
+    },
+    "sources": [],
+    "evidenceRequests": [],
+    "rejected": []
+  }
+}
