@@ -2,27 +2,27 @@
   {
     "name": "daily-logger",
     "type": "repo",
-    "count": 130
+    "count": 131
   },
   {
     "name": "ci-cd",
     "type": "practice",
-    "count": 106
+    "count": 107
   },
   {
     "name": "core",
     "type": "repo",
-    "count": 99
+    "count": 100
   },
   {
     "name": "assistant-centric",
     "type": "concept",
-    "count": 88
+    "count": 89
   },
   {
     "name": "hardening",
     "type": "practice",
-    "count": 63
+    "count": 64
   },
   {
     "name": "model-behavior-as-design",
@@ -30,13 +30,13 @@
     "count": 48
   },
   {
-    "name": "rest-day",
-    "type": "activity",
-    "count": 39
-  },
-  {
     "name": "tooling-for-iteration",
     "type": "concept",
+    "count": 40
+  },
+  {
+    "name": "rest-day",
+    "type": "activity",
     "count": 39
   },
   {
@@ -135,6 +135,11 @@
     "count": 11
   },
   {
+    "name": "cca-prep",
+    "type": "repo",
+    "count": 10
+  },
+  {
     "name": "wayfinder",
     "type": "concept",
     "count": 10
@@ -160,11 +165,6 @@
     "count": 9
   },
   {
-    "name": "cca-prep",
-    "type": "repo",
-    "count": 8
-  },
-  {
     "name": "workstation-yuri",
     "type": "repo",
     "count": 8
@@ -178,6 +178,11 @@
     "name": "core-reader",
     "type": "repo",
     "count": 8
+  },
+  {
+    "name": "HouseholdAgentKit",
+    "type": "concept",
+    "count": 7
   },
   {
     "name": "ojfbot",
@@ -213,11 +218,6 @@
     "name": "frame-agent",
     "type": "arch",
     "count": 7
-  },
-  {
-    "name": "HouseholdAgentKit",
-    "type": "concept",
-    "count": 6
   },
   {
     "name": "build",
