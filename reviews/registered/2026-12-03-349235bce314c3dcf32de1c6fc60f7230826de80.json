@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "codex-independent-20261203-349235bce314",
+  "article": {
+    "date": "2026-12-03",
+    "sourceCommitSha": "349235bce314c3dcf32de1c6fc60f7230826de80",
+    "blobSha": "dfe6b2e9083cddf42cb70e91595168bc7bd26991"
+  },
+  "reviewer": {
+    "name": "OpenAI Codex automation agent; exact model configuration not exposed",
+    "sessionId": null
+  },
+  "reviewedAt": "2026-12-03T18:53:45Z",
+  "scope": "Final deployed Draft JSON and pinned source/article/action bytes; HouseholdAgentKit #38 and #45 plus PRs #46-#52 and current review receipts; core #751; cca-prep #40 and #41 current-head commits; DailyLogger #620, #611, their workflow logs and the all-open review Draft queue; held-candidate custody. Browser-rendered article and authenticated review UI unavailable. Read-only advisory review; no article revision or acceptance, finding disposition, action admission or settlement, readiness/merge, workflow dispatch, runtime, or scheduling authority.",
+  "fullRecordBlobSha": "a82e58fc8533e22c032aeaa9afc6f0266200d0bf",
+  "fullRecordPath": "reviews/articles/2026-12-03-349235bce314c3dcf32de1c6fc60f7230826de80.md",
+  "result": "completed",
+  "findings": [
+    {
+      "id": "C1",
+      "classification": "confirmed_error",
+      "title": "Seven cross-repository links point to daily-logger instead",
+      "location": "Line 17 links core #751, cca-prep #40 and #41, and HouseholdAgentKit #48 through #52 under ojfbot/daily-logger/pull.",
+      "explanation": "The named pull requests live in core, cca-prep, and HouseholdAgentKit. The visible authored links therefore send readers to unrelated daily-logger pull request numbers.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L17",
+        "https://github.com/ojfbot/core/pull/751",
+        "https://github.com/ojfbot/cca-prep/pull/40",
+        "https://github.com/ojfbot/cca-prep/pull/41",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/48",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/52"
+      ],
+      "correction": "Use each pull request's owning repository in the seven URLs.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C2",
+      "classification": "confirmed_error",
+      "title": "PR #46 is P1 and has documented owner and reviewer gates",
+      "location": "Lines 27-29, line 68, and the first generated candidate call #46 P0, describe an unrecorded human hold, and propose merging it.",
+      "explanation": "Issue #45, which #46 closes, is P1. PR #46 records that doctor.py changes wait for the owner's merge and that a different agent should review them.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L27",
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L68",
+        "https://github.com/ojfbot/HouseholdAgentKit/issues/45",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/46"
+      ],
+      "correction": "Call #46 a P1 owner-merge fix. Verify the required different-agent review and current checks, then leave merge to the owner; do not characterize the documented policy gate as an unrecorded rationale.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C3",
+      "classification": "confirmed_error",
+      "title": "PR #46 is not the recorded prerequisite for the #38 repair stack",
+      "location": "Lines 21-29 and 49-51 make #46 the sole correctness prerequisite and say #48-#51 can merge once it lands.",
+      "explanation": "Issue #38 records the merge order as #48 to #49 to #50 to #51, with #52 independent; it does not put #46 in that sequence. Current repair-round reviews of #48 and #49 still report NOT CLEAN.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L21",
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L49",
+        "https://github.com/ojfbot/HouseholdAgentKit/issues/38",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/48#issuecomment-7361438027",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/49#issuecomment-7361438519"
+      ],
+      "correction": "Report the order and independent #52 track from #38. Do not say #46 alone unlocks merging or present the stack as merge-ready while current-head review findings remain open.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C4",
+      "classification": "confirmed_error",
+      "title": "Issue #38 has fifteen numbered findings and additional closure gates",
+      "location": "Line 49 says the sequence closes all 21 findings from issue #38 and then closes the audit.",
+      "explanation": "Issue #38 enumerates findings 3, 4, 8, and 10 through 21: fifteen numbered findings. Its done-when also requires owner merges, a different-agent review of each PR, and the gate command before closure.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L49",
+        "https://github.com/ojfbot/HouseholdAgentKit/issues/38"
+      ],
+      "correction": "Say the issue tracks fifteen numbered findings and can close only after the documented merge, independent-review, and gate evidence is complete.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C5",
+      "classification": "confirmed_error",
+      "title": "The two pipeline failures have owners and recorded diagnoses",
+      "location": "Lines 39-41 and 51 call #620 and #611 undiagnosed, ownerless, and contradictory with this article's publication; #620 is additionally called P0.",
+      "explanation": "Both issues are assigned to ojfbot and neither carries P0. Run 46830505767 failed because generation ran before the 03:30 Chicago reporting interval closed; later run 47100708688 succeeded. Cleaner run 46172692929 records non-JSON README and ROADMAP model replies.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L39",
+        "https://github.com/ojfbot/daily-logger/issues/620",
+        "https://github.com/ojfbot/daily-logger/issues/611",
+        "https://github.com/ojfbot/daily-logger/actions/runs/46830505767",
+        "https://github.com/ojfbot/daily-logger/actions/runs/47100708688",
+        "https://github.com/ojfbot/daily-logger/actions/runs/46172692929"
+      ],
+      "correction": "Distinguish the diagnosed failed receipts from current workflow health, retain the recorded assignee, and do not invent a P0 label or an unresolved contradiction.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C6",
+      "classification": "confirmed_error",
+      "title": "The cca-prep overnight changes are recorded as substantive review repairs",
+      "location": "Line 17 says the nature of #40 and #41 updates is unknown; line 53 says whether #40 is review-complete is not recorded.",
+      "explanation": "The current heads explicitly say they address two reviews and change product code, tests, and supporting material. Neither exact current head has a later independent review receipt, so completion remains unverified even though the nature of the changes is recorded.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L17",
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L53",
+        "https://github.com/ojfbot/cca-prep/commit/12bb6da9428efc86391190461d44fce3104ecbc5",
+        "https://github.com/ojfbot/cca-prep/commit/216afc370b9c7f469a19cd6e1137b9847a5e3f23"
+      ],
+      "correction": "Describe the updates as substantive review-fix commits. Say current-head review completion remains unverified because no later review receipt was found; do not say the change nature itself is unknown.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C7",
+      "classification": "confirmed_error",
+      "title": "Core #751 records a found design fault, not an unknown incident-versus-theory distinction",
+      "location": "Line 35 says whether #731's race was observed or theoretical is not recorded.",
+      "explanation": "Core #751 says the first design had two parties deciding and that three review rounds found faults in the agreement. It separately records an approved post-merge throwaway rehearsal that has not run and production settings that are not installed.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L35",
+        "https://github.com/ojfbot/core/pull/751"
+      ],
+      "correction": "Report the design fault as review-discovered, not unknown. Keep the unrun rehearsal and absent production settings as separate readiness limits.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C8",
+      "classification": "confirmed_error",
+      "title": "The review Draft inventory omits eleven open reviews",
+      "location": "Lines 72-78 list six review Drafts and say six are open, oldest #606.",
+      "explanation": "Sixteen older independent-audit Drafts were open before #618, making seventeen review-only Drafts at the source. The oldest is #533 for November 8, not #606.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/349235bce314c3dcf32de1c6fc60f7230826de80/_articles/2026-12-03.md#L72",
+        "https://github.com/ojfbot/daily-logger/pulls?q=is%3Apr+is%3Aopen+draft%3Atrue+%22independent+article+audit%22",
+        "https://github.com/ojfbot/daily-logger/pull/533",
+        "https://github.com/ojfbot/daily-logger/pull/618"
+      ],
+      "correction": "Report the full open review-only queue and actual oldest item, or explicitly label the displayed six as a recent subset rather than the complete inventory.",
+      "disposition": { "kind": "open" }
+    }
+  ]
+}
