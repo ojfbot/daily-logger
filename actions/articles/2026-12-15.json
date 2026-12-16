@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "suggestions": [],
+  "decisions": [],
+  "snapshot": {
+    "date": "2026-12-15",
+    "status": "draft",
+    "review": {
+      "state": "pending",
+      "reason": "Ambiguous or unsupported exact-command PR target; review pending"
+    },
+    "articleDigest": "c6f38058fb4729980804ecec3930341ab61b14fbcabf4ba5a7fb67ae16e0958b",
+    "roundId": "35d9f0edd9bf80e57c6cf0843d759590b8b1f9a479f69e73a3eddf960d179283",
+    "reviewCycle": {
+      "phase": "generation"
+    },
+    "actionKeys": [],
+    "draftCandidates": [
+      {
+        "candidateId": "8bf9e8439ead3127d44749e242a816c0f1e527594757c73ea90e83c466456e8b",
+        "payload": {
+          "command": "gh pr view 46 --repo HouseholdAgentKit && gh pr checks 46",
+          "description": "Confirm CI status on current HEAD for #46 (kit doctor rebase-merge fix, P0) before treating it as merge-ready. 'Stated as merge-ready' is sourced from the PR description, not a verified green build.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-15"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "b9c41f23a96841d10bbf682fa809a05ecd0ab0ede152aae26be15f8886e40e76",
+        "payload": {
+          "command": "gh pr view 52 --repo HouseholdAgentKit && gh pr checks 52",
+          "description": "Same verification for #52 (stage-0 engine rejection fix). Independent of the stacked chain and stated as merge-ready; CI confirmation is the prerequisite before merge.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-15"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "5cc898268ecda86eeb8c4c73c29a07b41c6381ca2c8fb8cca76cfa0638f3b315",
+        "payload": {
+          "command": "gh run list --workflow=daily-blog.yml --repo daily-logger --limit 10",
+          "description": "Read the last 10 workflow run logs for daily-blog.yml to establish the actual failure mode for Issue #620. 19 days open with no diagnosed root cause. This is the prerequisite for any publish-pipeline triage decision.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-15"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "66c8482b61227b721f8fd6df1f4a52fddc112b471a328459a9be184bba0ff414",
+        "payload": {
+          "command": "gh run list --workflow=daily-cleaner.yml --repo daily-logger --limit 10",
+          "description": "Same log pull for the daily-cleaner.yml alert (#611), which predates #620. Two undiagnosed pipeline alerts in the same publish infrastructure is a pattern; triage them together.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-15"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "9d94600a467ec8bca4a8421ce8708d362471d2303d60fe5c5932712117161c74",
+        "payload": {
+          "command": "gh pr view 48 --repo HouseholdAgentKit",
+          "description": "Check the review history and age of PR #48 (stacked chain entry point). If it has had no review pass, the stacked chain is stale, not just sequenced. The entry point's review status is the single most important unknown in the kit queue.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-15"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      }
+    ],
+    "draftContext": {
+      "kind": "retained",
+      "markdown": "Two independent HouseholdAgentKit PRs (#46 and #52) are stated as merge-ready with no external technical blockers; merge-readiness is sourced from PR descriptions, not confirmed green CI in supplied context. CI status on current HEAD for both must be verified before any merge recommendation is actioned. PR #47 (settings script) is independently in review and may also be merge-ready, which would reduce the open count to six rather than seven — not confirmed by supplied context.\n\nThe stacked chain entry point is #48; its review age and whether it has received any review pass are not established by supplied context. This is the most important unknown in the kit queue: a stale entry point with no reviewer attention is a different problem than a sequenced chain waiting its turn.\n\nBoth daily-logger pipeline alerts (#620, #611) have unknown failure modes. Whether the publish pipeline's fallback path is working or whether silent publish gaps have already occurred is not confirmed. The five daily-logger audit drafts (#612, #614, #616, #618, #622) may be evidence of a materialized gap if they stalled due to the pipeline failure — connection is unconfirmed. Workflow run log inspection is the required next step.\n\nCore #731 requires a conductor close (owner-initiated action, not automated) before #751 is unblocked. No named owner or timeline in supplied context. This is a named human gate with no assigned actor.\n\nCore #745 and #730 are both in draft with no stated blocker — owner decision required to advance either to review.\n\nFrame is not implicated in this interval based on supplied context. HouseholdAgentKit is not on Frame's Tier-A critical path based on supplied context; its relevance to l2-ojfbot P2 is via the FleetRunner chain, not direct Frame infrastructure. The scope of l2-ojfbot P2 and what fraction of it the HouseholdAgentKit queue represents are not established by supplied context."
+    },
+    "stateDigest": "e711c2dcf0af09cb3beae72ddc065b4aa4b3ff88410dc58f15ccc66a321f81fa",
+    "verification": {
+      "proposer": "not-verified",
+      "verifier": "not-verified",
+      "promptVersion": "action-review-pending-v5-draft-candidate-custody",
+      "proposalSha256": "62a2fed3d6e08c44835fce71f02210b1ddabfb066e39edf1e6c261988f824dd3",
+      "verdicts": []
+    },
+    "sources": [],
+    "evidenceRequests": [],
+    "rejected": []
+  }
+}
