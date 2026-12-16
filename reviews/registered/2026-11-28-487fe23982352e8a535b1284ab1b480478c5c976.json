@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "codex-independent-20261128-487fe2398235",
+  "article": {
+    "date": "2026-11-28",
+    "sourceCommitSha": "487fe23982352e8a535b1284ab1b480478c5c976",
+    "blobSha": "9e9de2971ae1a0eda1b11e9fa114aba6a004dfaa"
+  },
+  "reviewer": {
+    "name": "OpenAI Codex automation agent; exact model configuration not exposed",
+    "sessionId": null
+  },
+  "reviewedAt": "2026-11-30T01:38:09Z",
+  "scope": "Final deployed Draft JSON and pinned source/article/action bytes; HouseholdAgentKit #38 and #45 plus PRs #46-#52; core #731, #751 and the held close command; DailyLogger #611, PR #608, the November 27 cleaner run log, and the all-open review Draft queue; held-candidate custody. Browser-rendered article and authenticated review UI unavailable. Read-only advisory review; no article revision or acceptance, finding disposition, action admission or settlement, readiness/merge, workflow dispatch, runtime, or scheduling authority.",
+  "fullRecordBlobSha": "35daaaffc335bd9698aa34fa7bb80f65d980fbbd",
+  "fullRecordPath": "reviews/articles/2026-11-28-487fe23982352e8a535b1284ab1b480478c5c976.md",
+  "result": "completed",
+  "findings": [
+    {
+      "id": "C1",
+      "classification": "confirmed_error",
+      "title": "PR #46 is P1, not P0, and retains owner and reviewer gates",
+      "location": "Title, opening, PR #46 heading and prose, roadmap next milestone, and the first held candidate call #46 P0, Merge Now, and immediately mergeable.",
+      "explanation": "Issue #45, which #46 closes, is labeled P1. PR #46 says doctor.py changes wait for the owner's merge and a different agent should review them. The article also admits its evidence did not include the specific review state.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/_articles/2026-11-28.md#L3",
+        "https://github.com/ojfbot/HouseholdAgentKit/issues/45",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/46"
+      ],
+      "correction": "Call #46 a P1 owner-merge fix. Verify a different-agent review and current checks, then leave the merge decision to the owner; do not present immediate merge as established or authorized.",
+      "disposition": {
+        "kind": "open"
+      }
+    },
+    {
+      "id": "C2",
+      "classification": "confirmed_error",
+      "title": "Issue #38 records false greens, not failed assertions",
+      "location": "Line 31 defines each issue #38 finding as a failed assertion that kit doctor recorded as not passing.",
+      "explanation": "Issue #38 says the opposite: the independent review built broken setups that the checks still called green. Its repair protocol plants those breaks and tightens each check until it goes red.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/_articles/2026-11-28.md#L31",
+        "https://github.com/ojfbot/HouseholdAgentKit/issues/38"
+      ],
+      "correction": "Describe the findings as false greens: broken setups kit doctor incorrectly passed. The repair turns each known hole into a planted break and makes the corresponding check go red.",
+      "disposition": {
+        "kind": "open"
+      }
+    },
+    {
+      "id": "C3",
+      "classification": "confirmed_error",
+      "title": "PRs #48 through #51 do not close issue #38",
+      "location": "Lines 31 and 57 say the doctor sequence terminates with #51 and closes issue #38.",
+      "explanation": "PR #51 says the stack covers every doctor finding but does not close #38 because the engine half of finding 4 remains. PR #52 is that independent stage-0 engine fix.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/_articles/2026-11-28.md#L31",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/51",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/52"
+      ],
+      "correction": "Say #48-#51 complete the doctor half. Issue #38 can close only after the independent #52 engine half also lands and the issue's done-when evidence is satisfied.",
+      "disposition": {
+        "kind": "open"
+      }
+    },
+    {
+      "id": "C4",
+      "classification": "confirmed_error",
+      "title": "Issue #38 gates rung 3, not rung 1",
+      "location": "Line 57 says closing issue #38 qualifies rung 1 of the HouseholdAgentKit integration ladder.",
+      "explanation": "Issue #38 explicitly says rung 2 can run first and rung 3 does not start until the issue is closed.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/_articles/2026-11-28.md#L57",
+        "https://github.com/ojfbot/HouseholdAgentKit/issues/38"
+      ],
+      "correction": "Say closing #38 is a prerequisite for starting rung 3. It is not the qualification of rung 1.",
+      "disposition": {
+        "kind": "open"
+      }
+    },
+    {
+      "id": "C5",
+      "classification": "confirmed_error",
+      "title": "The cleaner failure was diagnosed before this article and has an assignee",
+      "location": "Lines 47-49 and 59 call the underlying cleaner failure undiagnosed and say no owner is named; the third held candidate repeats that premise.",
+      "explanation": "Issue #611 is assigned to ojfbot. The November 27 cleaner job log, available before this article's generation, identifies the exact failure class: README and ROADMAP validator replies were not JSON. The November 28 run later repeated the same failures.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/_articles/2026-11-28.md#L47",
+        "https://github.com/ojfbot/daily-logger/issues/611",
+        "https://github.com/ojfbot/daily-logger/actions/runs/45979937919/job/140441037730"
+      ],
+      "correction": "Report the known non-JSON output-shape failure and the recorded assignee. The open question is how to repair or constrain those validator replies, not what error class occurred or whether anyone is assigned.",
+      "disposition": {
+        "kind": "open"
+      }
+    },
+    {
+      "id": "C6",
+      "classification": "confirmed_error",
+      "title": "There were sixteen open review Drafts, not five",
+      "location": "Lines 61-67 list five review-only Drafts and call #606 the oldest.",
+      "explanation": "The open Draft independent-audit query returns sixteen matching PRs already present by the article source: #533, #535, #537, #539, #541, #543, #545, #547, #551, #553, #558, #606, #607, #612, #614 and #616. The oldest is #533 for November 8.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/_articles/2026-11-28.md#L61",
+        "https://github.com/ojfbot/daily-logger/pulls?q=is%3Apr+is%3Aopen+draft%3Atrue+%22independent+article+audit%22",
+        "https://github.com/ojfbot/daily-logger/pull/533"
+      ],
+      "correction": "Report sixteen open review Drafts, oldest #533. If only five recent entries are shown, label them as a recent subset rather than the full queue.",
+      "disposition": {
+        "kind": "open"
+      }
+    },
+    {
+      "id": "C7",
+      "classification": "confirmed_error",
+      "title": "The held #731 close command fabricates conductor authority and runtime urgency",
+      "location": "Line 43 says conductor identity and the close blocker are unknown, line 59 calls the close overdue, and the second held candidate proposes closing #731 with the comment 'closing as conductor.'",
+      "explanation": "Core #751 leaves #731 for the conductor to close but grants no conductor role to this article, reviewer, or submitting account. The pinned action map marks all candidates awaiting-review, both agents not-verified, and the review pending for an ambiguous or unsupported exact-command PR target. An unmerged superseded proposal does not itself execute or create production split-brain.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/_articles/2026-11-28.md#L43",
+        "https://github.com/ojfbot/core/pull/751",
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/actions/articles/2026-11-28.json"
+      ],
+      "correction": "Retain #731 as superseded and owner/conductor-gated. A read-only status check is safe; do not close it, claim conductor identity, or describe the open proposal itself as a production split-brain condition without the authorized conductor decision.",
+      "disposition": {
+        "kind": "open"
+      }
+    },
+    {
+      "id": "U1",
+      "classification": "unverified_claim",
+      "title": "One HouseholdAgentKit closure is not established as the fleet-wide trust exit condition",
+      "location": "Line 55 says the false-green cascade across six repositories exits when HouseholdAgentKit #38 closes and kit doctor reads clean, making the fleet tooling layer trustworthy enough to build on.",
+      "explanation": "Issue #38 defines HouseholdAgentKit-specific doctor and stage-0 evidence and gates that repository's rung 3. It does not define closure for workstation-yuri, daily-logger, core, github-actions or BookcaseDiscovery, nor a fleet-wide trust certification.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/487fe23982352e8a535b1284ab1b480478c5c976/_articles/2026-11-28.md#L55",
+        "https://github.com/ojfbot/HouseholdAgentKit/issues/38"
+      ],
+      "correction": "Bound the claim to HouseholdAgentKit: #38 closure is its rung-3 prerequisite. Keep fleet-wide false-green status and exit criteria unverified unless the other repositories' primary gates are cited.",
+      "disposition": {
+        "kind": "open"
+      }
+    }
+  ]
+}
