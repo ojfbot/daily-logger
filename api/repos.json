@@ -1,12 +1,12 @@
 [
   {
     "name": "daily-logger",
-    "articleCount": 178,
+    "articleCount": 179,
     "totalCommits": 2139,
     "relatedTags": [
       "daily-logger",
-      "HouseholdAgentKit",
       "core",
+      "HouseholdAgentKit",
       "cca-prep",
       "rest-day",
       "ci-cd",
@@ -264,12 +264,12 @@
   },
   {
     "name": "core",
-    "articleCount": 108,
+    "articleCount": 109,
     "totalCommits": 1740,
     "relatedTags": [
       "daily-logger",
-      "HouseholdAgentKit",
       "core",
+      "HouseholdAgentKit",
       "cca-prep",
       "rest-day",
       "ci-cd",
@@ -1491,12 +1491,12 @@
   },
   {
     "name": "cca-prep",
-    "articleCount": 13,
+    "articleCount": 14,
     "totalCommits": 106,
     "relatedTags": [
       "daily-logger",
-      "HouseholdAgentKit",
       "core",
+      "HouseholdAgentKit",
       "cca-prep",
       "rest-day",
       "ci-cd",
