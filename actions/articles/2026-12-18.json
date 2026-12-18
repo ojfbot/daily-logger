@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "suggestions": [],
+  "decisions": [],
+  "snapshot": {
+    "date": "2026-12-18",
+    "status": "draft",
+    "review": {
+      "state": "pending",
+      "reason": "Ambiguous or unsupported exact-command PR target; review pending"
+    },
+    "articleDigest": "ffb798bc68beeb122c92715ee587bec952cf72572b5ce835178c060d8e193f60",
+    "roundId": "dfc527820e05201a0f7e90e9d2d45278e58c167167b232b9ed907f7781882b45",
+    "reviewCycle": {
+      "phase": "generation"
+    },
+    "actionKeys": [],
+    "draftCandidates": [
+      {
+        "candidateId": "95a1c800ceb8cb869768138c1f95daebca0920a7c3055f1b678fe62a4afaea4f",
+        "payload": {
+          "command": "gh pr view 48 --repo ojfbot/HouseholdAgentKit --json reviews,reviewDecision,state",
+          "description": "Determine the review status of HouseholdAgentKit #48 (passed-date gate + known-holes unproven fix, entry point of the doctor stack). The result distinguishes three different owner actions: unreviewed → run a review pass; changes-requested → address feedback; approved → merge. Twenty-two days open with no recorded merge.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-18"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "66ebd0653aac3993a45fcc7006a3f0a6a23beb3ceff15a3b3423a68b617472ab",
+        "payload": {
+          "command": "gh issue comment 620 --repo ojfbot/daily-logger --body '/disable'",
+          "description": "If daily-blog.yml root cause is not diagnosable in the next commit session, invoke /disable on issue #620 to stop the cron and create an explicit documented hold. daily-blog.yml is the publication pipeline — a silent ongoing failure there is elevated-priority noise. Fifteen days without a fix or suppression decision.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-18"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "2a9e6a5fa5fe31ba6e05a6a60e557c0ac342b27f5faf54656367e07038bbb8ae",
+        "payload": {
+          "command": "gh issue comment 611 --repo ojfbot/daily-logger --body '/disable'",
+          "description": "Same suppression path for daily-cleaner.yml (#611, twenty-two days). Lower production risk than daily-blog.yml, but the same signal-degradation argument applies. Either diagnose and fix, or disable and document the hold — the current state of neither is not acceptable for a live alert channel.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-18"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "1ecddb5dbcbc5152543e40e676754fca225af8e2608fbdbf368b23e5f5daed5d",
+        "payload": {
+          "command": "gh pr close 731 --repo ojfbot/core --comment 'Superseded by #751 (single-decider redesign). Closing to clear merge queue noise.'",
+          "description": "Close core #731 (superseded promote script). It has been open since 2026-11-25 alongside its replacement #751. A superseded PR open for twenty-two days is the same signal-quality problem as the undiagnosed pipeline alerts — it is noise that makes the real queue harder to read. If 'the conductor' is not Jim, confirm ownership before closing.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-12-18"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "643c8441b0aa43e0032adb32d6fb3b6fb6c58e7e6281df52f76d186f34a49de1",
+        "payload": {
+          "command": "gh pr view 40 --repo ojfbot/cca-prep --json reviews,reviewDecision,state",
+          "description": "Check review status of cca-prep #40 (LCAE exam pack), which blocks #41. Same stacked-PR dependency pattern as HouseholdAgentKit, same 22-day aging mark, same review-status ambiguity. The roadmap pulse has named this track as stalled in every audit since 2026-11-25; this is the first audit cycle with a corresponding decision entry.",
+          "repo": "cca-prep",
+          "status": "open",
+          "sourceDate": "2026-12-18"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      }
+    ],
+    "draftContext": {
+      "kind": "retained",
+      "markdown": "Reporting interval contains zero commits and one in-window PR event: daily-logger #625 (independent audit of 2026-12-15 article) opened and updated 2026-12-17. No merges occurred.\n\nREVIEW STATUS GAPS (not resolvable from supplied context):\n- HouseholdAgentKit #48: whether it is unreviewed, reviewed-with-changes-requested, or reviewed-approved-but-not-merged is unknown. These are three different owner actions.\n- cca-prep #40: same ambiguity. No review status established.\n- core #751: review-ready per the article, but the named owner who controls merge sequencing is not identified.\n- core #731: \"conductor\" who should close this superseded PR is not named. No deadline or escalation path recorded.\n\nPIPELINE ALERT DIAGNOSIS GAPS:\n- #620 (daily-blog.yml): root cause not recorded. Whether failure is known-cause-no-time-to-fix or genuinely unknown is not established. daily-blog.yml is the publication pipeline — priority of diagnosis is elevated.\n- #611 (daily-cleaner.yml): same gap. Routine cleanup workflow, lower production risk than #620.\n- /disable mechanics: commenting the command into the issue triggers schedule suppression per the issue body. This is the documented fast path if fix is deferred.\n\nADR-0109: cited as rationale for single-decider constraint in core #751. File path not surfaced in supplied context. Verification requires locating it in the core repo.\n\nDRAFT AUDIT PR BACKLOG (daily-logger #612–#625): six open DRAFTs, oldest 22 days. They do not block publication. Whether the independent review process is under-resourced, the gate never triggers, or this workflow has become vestigial is not established. No disposition signal is present in the supplied context.\n\nPRIORITY ORDERING: no explicit severity ranking across the four stalled tracks is recorded. The supplied context does not establish a threshold at which 22-day aging triggers escalation. That threshold, if it exists, is not documented.\n\nFRAME: Frame does not appear in this audit. Its absence from three consecutive rest days and this queue audit is not explained by the supplied context. Whether Frame is in a deliberate hold or simply not in the active queue is unknown.\n\nOpen actions: 83 open actions plus 3 reviewed-canonical records carry continuity context. No settlement authority is conferred here; the separate verified action review owns disposition."
+    },
+    "stateDigest": "42127d22493c8bd859b7a61398e2811b5392ba12b9ef4b2028800731b3da7906",
+    "verification": {
+      "proposer": "not-verified",
+      "verifier": "not-verified",
+      "promptVersion": "action-review-pending-v5-draft-candidate-custody",
+      "proposalSha256": "62a2fed3d6e08c44835fce71f02210b1ddabfb066e39edf1e6c261988f824dd3",
+      "verdicts": []
+    },
+    "sources": [],
+    "evidenceRequests": [],
+    "rejected": []
+  }
+}

@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Thursday — Rest Day Audit: Queue Aging, the HouseholdAgentKit Freeze, and Two Pipeline Alerts With No Diagnosis",
+    "summary": "No commits Thursday; the HouseholdAgentKit doctor stack has sat frozen for three weeks and two daily-logger pipeline alerts remain undiagnosed at fifteen and twenty-two days old.",
+    "tags": [
+      {
+        "name": "daily-logger",
+        "type": "repo"
+      },
+      {
+        "name": "core",
+        "type": "repo"
+      },
+      {
+        "name": "HouseholdAgentKit",
+        "type": "concept"
+      },
+      {
+        "name": "cca-prep",
+        "type": "repo"
+      },
+      {
+        "name": "rest-day",
+        "type": "activity"
+      },
+      {
+        "name": "ci-cd",
+        "type": "practice"
+      },
+      {
+        "name": "hardening",
+        "type": "practice"
+      },
+      {
+        "name": "stacked-prs",
+        "type": "concept"
+      }
+    ],
+    "reposActive": [
+      "daily-logger",
+      "core",
+      "cca-prep"
+    ],
+    "commitCount": 0,
+    "activityType": "rest",
+    "schemaVersion": 1,
+    "status": "draft",
+    "decisions": [
+      {
+        "title": "HouseholdAgentKit doctor stack: stacked merge discipline and the cost of a frozen entry point",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Independent PRs (#46, #47, #52) versus the stacked doctor chain",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "daily-logger pipeline alerts: two undiagnosed failures with no suppression or fix decision",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "core #751 (FleetRunner promote, slice 4): supersedes #731, waiting on operator merge sequencing",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "cca-prep #40/#41 (LCAE): same stacked-PR pattern, same aging profile, no analysis in prior audits",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      }
+    ],
+    "actions": [],
+    "provenance": {
+      "schemaVersion": 1,
+      "run": {
+        "kind": "github-actions",
+        "capturedAt": "2026-12-18T15:55:47.116Z",
+        "runId": "50331759115",
+        "runNumber": 367,
+        "runAttempt": 1,
+        "event": "schedule",
+        "url": "https://github.com/ojfbot/daily-logger/actions/runs/50331759115",
+        "workflowRef": "ojfbot/daily-logger/.github/workflows/daily-blog.yml@refs/heads/main",
+        "sourceSha": "e043acd51269f1bc99a87fb9a622fcc143c9e275",
+        "actor": "ojfbot",
+        "scheduleExpression": "30 3 * * *",
+        "timezone": "America/Chicago",
+        "timing": {
+          "status": "available",
+          "createdAt": "2026-12-18T15:54:13.000Z",
+          "startedAt": "2026-12-18T15:54:13.000Z",
+          "expectedAt": "2026-12-18T09:30:00.000Z",
+          "dispatchDelaySeconds": 23053,
+          "startDelaySeconds": 0
+        }
+      },
+      "authoring": [
+        {
+          "role": "draft",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "article-v8-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "e98dce2c035d74d5f1d68a6ba8bcc4da5b7da1059e42582e263f1e60eaa1ecba"
+        },
+        {
+          "role": "synthesis",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "council-synthesis-v3-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "3dfb130de94e33458f539a925d9d12446ffaaa88ad67a0b3c07801dbce21a325"
+        }
+      ],
+      "runtime": {
+        "nodeVersion": "v24.24.0",
+        "packageVersion": "0.1.0",
+        "runnerOs": "Linux",
+        "runnerArch": "X64",
+        "job": "generate"
+      }
+    }
+  },
+  {
     "date": "2026-12-15",
     "title": "Monday — Rest Day Audit: HouseholdAgentKit Queue Stall and the Pipeline Alert the Fleet Can't Ignore",
     "summary": "No commits Monday; eleven days since the HouseholdAgentKit doctor stack opened, with six PRs unmerged and two undiagnosed pipeline alerts active in daily-logger.",
