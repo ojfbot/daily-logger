@@ -2,17 +2,17 @@
   {
     "name": "daily-logger",
     "type": "repo",
-    "count": 133
+    "count": 134
   },
   {
     "name": "ci-cd",
     "type": "practice",
-    "count": 109
+    "count": 110
   },
   {
     "name": "core",
     "type": "repo",
-    "count": 102
+    "count": 103
   },
   {
     "name": "assistant-centric",
@@ -22,7 +22,7 @@
   {
     "name": "hardening",
     "type": "practice",
-    "count": 66
+    "count": 67
   },
   {
     "name": "model-behavior-as-design",
@@ -32,7 +32,7 @@
   {
     "name": "rest-day",
     "type": "activity",
-    "count": 41
+    "count": 42
   },
   {
     "name": "tooling-for-iteration",
@@ -110,14 +110,14 @@
     "count": 14
   },
   {
-    "name": "BookcaseDiscovery",
+    "name": "cca-prep",
     "type": "repo",
     "count": 13
   },
   {
-    "name": "cca-prep",
+    "name": "BookcaseDiscovery",
     "type": "repo",
-    "count": 12
+    "count": 13
   },
   {
     "name": "skill-catalog",
@@ -140,6 +140,11 @@
     "count": 11
   },
   {
+    "name": "HouseholdAgentKit",
+    "type": "concept",
+    "count": 10
+  },
+  {
     "name": "wayfinder",
     "type": "concept",
     "count": 10
@@ -148,11 +153,6 @@
     "name": "landing",
     "type": "repo",
     "count": 10
-  },
-  {
-    "name": "HouseholdAgentKit",
-    "type": "concept",
-    "count": 9
   },
   {
     "name": "provenance",
@@ -225,6 +225,11 @@
     "count": 6
   },
   {
+    "name": "stacked-prs",
+    "type": "concept",
+    "count": 5
+  },
+  {
     "name": "data-layer-integrity",
     "type": "concept",
     "count": 5
@@ -263,11 +268,6 @@
     "name": "container-presenter",
     "type": "arch",
     "count": 5
-  },
-  {
-    "name": "stacked-prs",
-    "type": "concept",
-    "count": 4
   },
   {
     "name": "seh-study",
