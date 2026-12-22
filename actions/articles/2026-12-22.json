@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "suggestions": [],
+  "decisions": [],
+  "snapshot": {
+    "date": "2026-12-22",
+    "status": "draft",
+    "review": {
+      "state": "pending",
+      "reason": "Ambiguous or unsupported exact-command PR target; review pending"
+    },
+    "articleDigest": "758acf35ff995e6fff03ebdf6031696a19e606251b7c10c60b05285508195fe9",
+    "roundId": "68ebd502e12b9647124e885363bf144941896b81057f881bba350723eb5b4a9d",
+    "reviewCycle": {
+      "phase": "generation"
+    },
+    "actionKeys": [],
+    "draftCandidates": [
+      {
+        "candidateId": "f5c36d48911c3f439ebbe381e50369a47ef7485abf28c181d349f097703d3eec",
+        "payload": {
+          "command": "gh pr view 48 --repo ojfbot/HouseholdAgentKit --json state,reviewDecision,statusCheckRollup,assignees",
+          "description": "Establish the actual block on #48: check status, review decision, and assignee. After 26 days and four audits naming it as the highest-leverage action, the reason it has not moved deserves a written sentence — not another deferral.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-22"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "529bbdd2f50ceb8cce72ec2d5af6276ada69f509ddf3093929f79a763068774b",
+        "payload": {
+          "command": "gh run list --repo ojfbot/daily-logger --workflow daily-blog.yml --limit 5 && gh run list --repo ojfbot/daily-logger --workflow daily-cleaner.yml --limit 5",
+          "description": "Pull the last five runs for each pipeline alert workflow (#620, #611). Read the failure output. Record one line of diagnosis — confirmed false positive, confirmed flapping, or confirmed failure mode. This converts a 26-day worry list entry into a decision.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-22"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "59aa72fe52d04a96e9fbdabb25c2db23d8a8baa3f8c46d7cf500080db8644039",
+        "payload": {
+          "command": "gh pr view 40 --repo ojfbot/cca-prep --json state,reviewDecision,statusCheckRollup,assignees",
+          "description": "Establish #40's review state. This has been listed as unknown across four consecutive audits. It is the entire prerequisite for the LCAE exam pack stack (#41). Checking it takes thirty seconds.",
+          "repo": "cca-prep",
+          "status": "open",
+          "sourceDate": "2026-12-22"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "39bfe3d8271f349b239b03819f9849301a07b91cd3a3fe9d2a04ccc519069852",
+        "payload": {
+          "command": "gh pr close 731 --repo ojfbot/core --comment 'Superseded by #751 (single-decider redesign). Closing per original disposition.'",
+          "description": "Close core #731 if the conductor role is active and the design decision is settled. This is an owner-gate, not a technical action — run this only after confirming the conductor has reviewed #751 and accepts it as the sole slice-4 record.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-12-22"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      }
+    ],
+    "draftContext": {
+      "kind": "retained",
+      "markdown": "Queue state is materially unchanged from the 2026-12-18 audit. The four stall categories are not equivalent and should not be triaged as a flat list: (1) HouseholdAgentKit #48 — block is unknown; first action is to open the PR, read the check status, and determine whether a reviewer is assigned or whether a design question is open. (2) Core #731/#751 — owner-gate; requires the conductor role to be active and to close #731. Whether the conductor role has a named holder is not established by context. (3) cca-prep #40/#41 — review state of #40 is unknown; establishing it is the entire prerequisite for the LCAE stack. (4) Daily-logger pipeline alerts #620/#611 — deferred by uninvested investigation time; articles have continued to ship, which argues against a hard delivery failure but does not confirm the alerts are false positives. A one-line triage note would close this.\n\nIndependent merge candidates with no sequencing constraint: HouseholdAgentKit #44, #54 (Dependabot), #52 (engine fix). HouseholdAgentKit #47 (settings script) has no stack dependency noted in context but its block status is not established — treat as unknown until verified.\n\nThe six daily-logger audit draft PRs (#612–#625) are advisory records for the independent action registry. The registry's operational state — what it is, where it lives, when it last ran — is not established by the supplied context. If the registry has not executed since November, the drafts are open items with no process attached, not advisory records.\n\nFrame is absent from all open PRs and blocked stacks this window. Whether this is intentional (fleet hardening running ahead of Frame work) or simply outside the audit's visibility is not established by context. No new candidate actions are introduced this window; the existing open action set covers all visible gaps."
+    },
+    "stateDigest": "e8135e4b4f361b8b72d67662b1b2052b66f3ddf91ee9c90aa29d74644a904a81",
+    "verification": {
+      "proposer": "not-verified",
+      "verifier": "not-verified",
+      "promptVersion": "action-review-pending-v5-draft-candidate-custody",
+      "proposalSha256": "62a2fed3d6e08c44835fce71f02210b1ddabfb066e39edf1e6c261988f824dd3",
+      "verdicts": []
+    },
+    "sources": [],
+    "evidenceRequests": [],
+    "rejected": []
+  }
+}
