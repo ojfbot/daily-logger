@@ -1,5 +1,163 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "Monday — Rest Day Audit: HouseholdAgentKit Gate Defects Surface, Doctor Stack Gets Fresh Head Commits",
+    "summary": "No commits Monday; independent Codex review found three gate defects now tracked in issue #55 and PR #56, while all four stacked doctor PRs received coordinated head commits.",
+    "tags": [
+      {
+        "name": "daily-logger",
+        "type": "repo"
+      },
+      {
+        "name": "HouseholdAgentKit",
+        "type": "concept"
+      },
+      {
+        "name": "core",
+        "type": "repo"
+      },
+      {
+        "name": "rest-day",
+        "type": "activity"
+      },
+      {
+        "name": "hardening",
+        "type": "practice"
+      },
+      {
+        "name": "stacked-prs",
+        "type": "concept"
+      },
+      {
+        "name": "ci-cd",
+        "type": "practice"
+      },
+      {
+        "name": "assistant-centric",
+        "type": "concept"
+      }
+    ],
+    "reposActive": [
+      "core",
+      "cca-prep",
+      "daily-logger"
+    ],
+    "commitCount": 0,
+    "activityType": "rest",
+    "schemaVersion": 1,
+    "status": "draft",
+    "decisions": [
+      {
+        "title": "Independent Codex review as a defect-discovery gate — why it found what CI didn't",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "PR #56 cut from main, independent of the doctor stack — why the separation matters",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Stacked doctor PRs (#48–#51) received fresh head commits — what this tells us about stack health",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      },
+      {
+        "title": "Gate semantics: why a string input that is truthy must be explicitly typed at the boundary",
+        "summary": "",
+        "repo": "daily-logger",
+        "relatedTags": []
+      }
+    ],
+    "actions": [],
+    "timeReferences": [
+      {
+        "text": "04:21Z and 04:54Z",
+        "occurrence": 0,
+        "kind": "interval",
+        "start": {
+          "text": "04:21Z",
+          "precision": "minute",
+          "certainty": "exact",
+          "resolution": {
+            "kind": "unresolved",
+            "reason": "missing-date"
+          }
+        },
+        "end": {
+          "text": "04:54Z",
+          "precision": "minute",
+          "certainty": "exact",
+          "resolution": {
+            "kind": "unresolved",
+            "reason": "missing-date"
+          }
+        },
+        "relation": "unestablished"
+      }
+    ],
+    "shipmentTimes": [
+      {
+        "status": "unavailable",
+        "source": {
+          "repo": "ojfbot/daily-logger",
+          "ref": "751",
+          "url": "https://github.com/ojfbot/daily-logger/pull/751"
+        },
+        "reason": "missing-merge-time"
+      }
+    ],
+    "provenance": {
+      "schemaVersion": 1,
+      "run": {
+        "kind": "github-actions",
+        "capturedAt": "2026-12-29T17:30:42.113Z",
+        "runId": "52575069833",
+        "runNumber": 378,
+        "runAttempt": 1,
+        "event": "schedule",
+        "url": "https://github.com/ojfbot/daily-logger/actions/runs/52575069833",
+        "workflowRef": "ojfbot/daily-logger/.github/workflows/daily-blog.yml@refs/heads/main",
+        "sourceSha": "b966715ed16a3a8251cf5a81d4908832fb8af721",
+        "actor": "ojfbot",
+        "scheduleExpression": "30 3 * * *",
+        "timezone": "America/Chicago",
+        "timing": {
+          "status": "available",
+          "createdAt": "2026-12-29T17:28:46.000Z",
+          "startedAt": "2026-12-29T17:28:46.000Z",
+          "expectedAt": "2026-12-29T09:30:00.000Z",
+          "dispatchDelaySeconds": 28726,
+          "startDelaySeconds": 0
+        }
+      },
+      "authoring": [
+        {
+          "role": "draft",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "article-v8-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "e98dce2c035d74d5f1d68a6ba8bcc4da5b7da1059e42582e263f1e60eaa1ecba"
+        },
+        {
+          "role": "synthesis",
+          "model": "claude-sonnet-4-6",
+          "promptVersion": "council-synthesis-v3-2026-11-19-fleet-roadmap-pulse",
+          "promptSha256": "3dfb130de94e33458f539a925d9d12446ffaaa88ad67a0b3c07801dbce21a325"
+        }
+      ],
+      "runtime": {
+        "nodeVersion": "v24.24.0",
+        "packageVersion": "0.1.0",
+        "runnerOs": "Linux",
+        "runnerArch": "X64",
+        "job": "generate"
+      }
+    }
+  },
+  {
     "date": "2026-12-22",
     "title": "Monday — Rest Day Audit: Dependabot Consolidation in HouseholdAgentKit and a Queue That Has Now Aged Four Weeks",
     "summary": "No commits Monday; HouseholdAgentKit's Dependabot queue consolidated a superseded ruff bump, while the doctor stack and FleetRunner promote script continue aging past four weeks unmerged.",
