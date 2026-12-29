@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "codex-independent-20261215-e043acd51269",
+  "article": {
+    "date": "2026-12-15",
+    "sourceCommitSha": "e043acd51269f1bc99a87fb9a622fcc143c9e275",
+    "blobSha": "cc6ea3f78db7f480c428ec26bfe8de07a9792441"
+  },
+  "reviewer": {
+    "name": "OpenAI Codex automation agent; exact model configuration not exposed",
+    "sessionId": null
+  },
+  "reviewedAt": "2026-12-17T05:02:44Z",
+  "scope": "Final deployed Draft JSON, public rendered article, pinned source/article/action bytes, HouseholdAgentKit #38/#45 and PRs #44/#46-#53 with current review receipts, DailyLogger #620/#611 and workflow logs, all-open review Draft queue and current discovery service, core #731/#751, and exact held-candidate custody. Authenticated review UI unavailable. Read-only advisory review; no article revision or acceptance, finding disposition, action admission or settlement, readiness/merge, workflow dispatch, runtime, or scheduling authority.",
+  "fullRecordBlobSha": "eab058c250b1feb90143236b190942652fb7810c",
+  "fullRecordPath": "reviews/articles/2026-12-15-e043acd51269f1bc99a87fb9a622fcc143c9e275.md",
+  "result": "completed",
+  "findings": [
+    {
+      "id": "C1",
+      "classification": "confirmed_error",
+      "title": "HouseholdAgentKit queue age, count and weekday are wrong",
+      "location": "Lines 3-6, 21-35, and 66-74 say the doctor stack opened eleven days earlier, call six PRs unmerged, and say #53 opened Monday.",
+      "explanation": "Repair PRs #46 through #52 were all opened November 25 and remained open, making seven repair PRs roughly nineteen to twenty days old at the article. Together with #44 and #53, the displayed queue contains nine open PRs. #53 was created Sunday in Chicago, not Monday.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L3",
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L21",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/44",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/46",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/52",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/53"
+      ],
+      "correction": "Report seven open repair PRs and nine displayed open HouseholdAgentKit PRs, date the repair set to November 25, and say #53 opened Sunday within the reporting window.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C2",
+      "classification": "confirmed_error",
+      "title": "PR #48 already has two review rounds and remains not clean",
+      "location": "Line 23, lines 55-57, and the fifth held candidate say #48's review history is unknown and propose checking whether it has had any review pass.",
+      "explanation": "The first and second-round reviews both report PR #48 NOT CLEAN. The current review identifies the remaining stage-0 dependency on #52, so the proposed review-history lookup duplicates known evidence.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L23",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/48#pullrequestreview-6066323433",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/48#issuecomment-7361438027"
+      ],
+      "correction": "Say #48 has two recorded independent review rounds and that its current repair round remains not clean. Preserve the cited remaining dependency instead of proposing a duplicate review-history lookup.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C3",
+      "classification": "confirmed_error",
+      "title": "PR #46 retains owner and different-agent review gates",
+      "location": "Lines 27-29, line 55, and the first held candidate call #46 P0 and say CI confirmation is the prerequisite before merge.",
+      "explanation": "Issue #45 says a different agent reviews and doctor.py changes wait for the owner's merge. PR #46 repeats the owner-merge gate and has no recorded review. Neither source labels it P0 or says green CI alone makes it merge-ready.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L27",
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L55",
+        "https://github.com/ojfbot/HouseholdAgentKit/issues/45",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/46"
+      ],
+      "correction": "Remove the unsupported P0 label. Verify both the required different-agent review and current checks, then leave the merge decision to the owner.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C4",
+      "classification": "confirmed_error",
+      "title": "Pipeline-alert age and undiagnosed claims contradict receipts",
+      "location": "Lines 39-41, 55-57, and two held candidates say #620 has been open since at least November 25 for nineteen days, call both failures unassigned or undiagnosed, and make reading their logs the next discovery step.",
+      "explanation": "#620 was created December 2 and is assigned to ojfbot. Run 49483603261 failed because collection started before the 03:30 Chicago interval closed. #611 is also assigned to ojfbot; run 47358798980 records a validator reply that was not JSON. Current article run 49718723622 succeeded.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L39",
+        "https://github.com/ojfbot/daily-logger/issues/620",
+        "https://github.com/ojfbot/daily-logger/actions/runs/49483603261",
+        "https://github.com/ojfbot/daily-logger/issues/611",
+        "https://github.com/ojfbot/daily-logger/actions/runs/47358798980",
+        "https://github.com/ojfbot/daily-logger/actions/runs/49718723622"
+      ],
+      "correction": "Distinguish each diagnosed failed receipt from current workflow health, retain the recorded assignee, date #620 from December 2, and do not present already-read logs as an unknown prerequisite.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C5",
+      "classification": "confirmed_error",
+      "title": "Five recent review PRs are not the full queue or stalled articles",
+      "location": "Lines 45-47 and 77 say five review-only audit drafts are open, imply they may be articles blocked by the publish failure, and say their disposition is unknown.",
+      "explanation": "The open Draft independent-review query returns eighteen review-only PRs, with #533 from November 8 the oldest and #622 only the newest. Their PR bodies publish advisory review data and retain supervised disposition. The pinned service intentionally discovers eligible open review PRs as proposed records.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L45",
+        "https://github.com/ojfbot/daily-logger/pulls?q=is%3Apr+is%3Aopen+draft%3Atrue+%22independent%22+%22review%22",
+        "https://github.com/ojfbot/daily-logger/pull/533",
+        "https://github.com/ojfbot/daily-logger/pull/622",
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/api/_lib/article-review-service.ts#L84-L170"
+      ],
+      "correction": "Report all eighteen open review-only Drafts or label the five as a recent subset. Describe Draft/open as their intentional proposed-review lifecycle, not evidence that article publication stalled.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "C6",
+      "classification": "confirmed_error",
+      "title": "Three held lookups are malformed or already answered",
+      "location": "Lines 83-93 propose bare-repository --repo values, reading both pipeline logs to discover failure modes, and checking whether #48 has review history.",
+      "explanation": "GitHub CLI defines --repo as [HOST/]OWNER/REPO, not a bare repository name. The #48 reviews and workflow receipts already answer the three discovery questions.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L83",
+        "https://cli.github.com/manual/gh_pr_view",
+        "https://cli.github.com/manual/gh_run_list",
+        "https://github.com/ojfbot/HouseholdAgentKit/pull/48#issuecomment-7361438027",
+        "https://github.com/ojfbot/daily-logger/actions/runs/49483603261",
+        "https://github.com/ojfbot/daily-logger/actions/runs/47358798980"
+      ],
+      "correction": "Use ojfbot/HouseholdAgentKit and ojfbot/daily-logger if the lookups are retained, and replace already-completed discovery with the actual remaining decision or evidence gate. Keep all candidates held until separate action review.",
+      "disposition": { "kind": "open" }
+    },
+    {
+      "id": "U1",
+      "classification": "unverified_claim",
+      "title": "Cross-project dependency chain and #731 close prerequisite are unverified",
+      "location": "Lines 23 and 53-57 call HouseholdAgentKit upstream of core #751 and measurable l2-ojfbot P2 progress, and say closing #731 is required before #751's path is clear.",
+      "explanation": "Core #751 says it supersedes #731 and that #731 is left open for the conductor to close. It does not state that closing #731 is a prerequisite, mention HouseholdAgentKit, or establish the claimed l2-ojfbot chain. #731 likewise does not supply that cross-project dependency.",
+      "evidenceUrls": [
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L23",
+        "https://github.com/ojfbot/daily-logger/blob/e043acd51269f1bc99a87fb9a622fcc143c9e275/_articles/2026-12-15.md#L53",
+        "https://github.com/ojfbot/core/pull/751",
+        "https://github.com/ojfbot/core/pull/731"
+      ],
+      "correction": "Cite the actual roadmap or issue that establishes each dependency and gate. Until then, report only that #751 supersedes #731 and that the older PR remains open for conductor disposition.",
+      "disposition": { "kind": "open" }
+    }
+  ]
+}
