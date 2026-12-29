@@ -2,27 +2,27 @@
   {
     "name": "daily-logger",
     "type": "repo",
-    "count": 134
+    "count": 135
   },
   {
     "name": "ci-cd",
     "type": "practice",
-    "count": 110
+    "count": 111
   },
   {
     "name": "core",
     "type": "repo",
-    "count": 103
+    "count": 104
   },
   {
     "name": "assistant-centric",
     "type": "concept",
-    "count": 89
+    "count": 90
   },
   {
     "name": "hardening",
     "type": "practice",
-    "count": 67
+    "count": 68
   },
   {
     "name": "model-behavior-as-design",
@@ -32,7 +32,7 @@
   {
     "name": "rest-day",
     "type": "activity",
-    "count": 42
+    "count": 43
   },
   {
     "name": "tooling-for-iteration",
@@ -130,6 +130,11 @@
     "count": 12
   },
   {
+    "name": "HouseholdAgentKit",
+    "type": "concept",
+    "count": 11
+  },
+  {
     "name": "audit",
     "type": "concept",
     "count": 11
@@ -138,11 +143,6 @@
     "name": "gas-town",
     "type": "phase",
     "count": 11
-  },
-  {
-    "name": "HouseholdAgentKit",
-    "type": "concept",
-    "count": 10
   },
   {
     "name": "wayfinder",
@@ -220,14 +220,14 @@
     "count": 7
   },
   {
-    "name": "build",
+    "name": "stacked-prs",
     "type": "concept",
     "count": 6
   },
   {
-    "name": "stacked-prs",
+    "name": "build",
     "type": "concept",
-    "count": 5
+    "count": 6
   },
   {
     "name": "data-layer-integrity",

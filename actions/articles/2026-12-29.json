@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "suggestions": [],
+  "decisions": [],
+  "snapshot": {
+    "date": "2026-12-29",
+    "status": "draft",
+    "review": {
+      "state": "pending",
+      "reason": "Ambiguous or unsupported exact-command PR target; review pending"
+    },
+    "articleDigest": "e5376394a723e1ca7e3d4086c735164a3bf424a697a3d00341088b1445dcca20",
+    "roundId": "a54021e7962bead5ed0c5154ea926794847cadf4b6513368c15696dad09ee52f",
+    "reviewCycle": {
+      "phase": "generation"
+    },
+    "actionKeys": [],
+    "draftCandidates": [
+      {
+        "candidateId": "b2ff1fd8abf4331379a04071ebacef90e55c3320d8cc356fd067af0e74fc1419",
+        "payload": {
+          "command": "gh pr merge 56 --squash --repo ojfbot/HouseholdAgentKit",
+          "description": "Merge #56 first — it is independent of the doctor stack, targets main, and closes issue #55 (three P1 gate correctness defects). No rebase of #48–#51 required.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-29"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "4db43b19376b0f78006c99a6d5a0dde925c2448f5890b0ebbae36615dcbda1f2",
+        "payload": {
+          "command": "gh pr merge 54 --squash --repo ojfbot/HouseholdAgentKit && gh pr merge 44 --squash --repo ojfbot/HouseholdAgentKit",
+          "description": "Merge both Dependabot PRs (#54 pyyaml+ruff, #44 actions group) — both are unblocked, security-adjacent, and have no recorded dependency on the doctor stack. #54 has been open since 2026-12-21.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-29"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "3af86842e99d3538f45a278616a56022541ed9f781af93c76865cfc4893bafcb",
+        "payload": {
+          "command": "gh issue comment 620 --repo ojfbot/daily-logger --body 'Diagnosis or /disable decision needed — 27 days open, no written triage recorded.' && gh issue comment 611 --repo ojfbot/daily-logger --body 'Diagnosis or /disable decision needed — 34 days open, no written triage recorded.'",
+          "description": "Force a written triage decision on pipeline alerts #620 and #611. Each needs either a diagnosis comment or an explicit /disable with reason. 34 days without either is not a status — it is a deferred decision.",
+          "repo": "daily-logger",
+          "status": "open",
+          "sourceDate": "2026-12-29"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "82f593290423db789d8c124bee269f18119943b9d3521ae74295b154fde1a358",
+        "payload": {
+          "command": "gh pr comment 46 --repo ojfbot/HouseholdAgentKit --body 'Is this independent of the #48–#51 stack? Does it need to merge before or after any card in the chain? Please confirm merge position so it can be added to the sequence.'",
+          "description": "Resolve PR #46's merge position. It is absent from the documented sequence (#56 → #48 → #49 → #50 → #51) and closes #45, but its relationship to the doctor stack is unrecorded. One comment clarifies whether it slots in or is genuinely independent.",
+          "repo": "HouseholdAgentKit",
+          "status": "open",
+          "sourceDate": "2026-12-29"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      },
+      {
+        "candidateId": "2828880d1705659a3af5867ecc1372566a8674a8f00d2ddf33dc2dfad9b2e47d",
+        "payload": {
+          "command": "gh pr close 731 --repo ojfbot/core --comment 'Superseded by #751. Closing per development log 2026-12-29.'",
+          "description": "Close core #731 — it is explicitly superseded by #751 and noted as awaiting conductor close. No named closer or date is recorded; this action completes the deferral with a written reason.",
+          "repo": "core",
+          "status": "open",
+          "sourceDate": "2026-12-29"
+        },
+        "review": {
+          "state": "awaiting-review"
+        }
+      }
+    ],
+    "draftContext": {
+      "kind": "retained",
+      "markdown": "Highest-priority unblocked merge: HouseholdAgentKit #56 (independent of doctor stack, targets main, closes issue #55 — three P1 gate correctness defects). After #56 lands, merge order is fully determined: #48 → #49 → #50 → #51, with #52 independently mergeable at any point. PR #46's merge position relative to the stack is unresolved and requires owner clarification before the stack completes.\n\nDependabot PRs #54 (open since 2026-12-21) and #44 are unblocked and uncontroversial per the supplied evidence; no merge decision is recorded in this interval.\n\nCore #731 (superseded promote script) is explicitly noted as left open for the conductor to close; no named closer or close date is recorded. Core #751 (G4-class work, owner-gated) has no recorded merge-sequencing decision and no age on its blockage in the supplied evidence.\n\nDaily-logger pipeline alerts #620 (daily-blog.yml, 27 days) and #611 (daily-cleaner.yml, 34 days) have no written diagnosis and no /disable decision recorded. The evidence does not establish whether these have been actively investigated or simply not prioritized.\n\nSix daily-logger audit draft PRs (#612–#625, oldest 2026-11-25) are accumulating with no written admission policy. Whether this is a deliberate batching pattern or unstructured draft debt is not established.\n\nFrame / HouseholdAgentKit relationship: the supplied evidence does not establish whether run_gate is a direct Frame dependency or fleet-level infrastructure. This gap should be resolved in HouseholdAgentKit's README.\n\nThe independent Codex review process is currently ad hoc (manual, triggered by PR #48). No decision to formalize it as a gate on shared-helper changes is recorded in this interval. The location of the run_gate function is not specified in the supplied evidence; the function name and three defect shapes are the search anchors for a cold return."
+    },
+    "stateDigest": "19da422f9b349abd99b27a8591946f99926433696fa5e71b3f1639df229213d6",
+    "verification": {
+      "proposer": "not-verified",
+      "verifier": "not-verified",
+      "promptVersion": "action-review-pending-v5-draft-candidate-custody",
+      "proposalSha256": "62a2fed3d6e08c44835fce71f02210b1ddabfb066e39edf1e6c261988f824dd3",
+      "verdicts": []
+    },
+    "sources": [],
+    "evidenceRequests": [],
+    "rejected": []
+  }
+}
